@@ -1,4 +1,4 @@
-0.24.1
+0.25.0
 /usr
 /usr/share
 /usr/share/metainfo
@@ -32,6 +32,8 @@
 /usr/share/icons/hicolor/16x16
 /usr/share/icons/hicolor/16x16/apps
 /usr/share/icons/hicolor/16x16/apps/ai.storyteller.vectorcraft.png
+/usr/share/thumbnailers
+/usr/share/thumbnailers/ai.storyteller.vectorcraft.thumbnailer
 /usr/share/doc
 /usr/share/mime
 /usr/share/mime/packages
