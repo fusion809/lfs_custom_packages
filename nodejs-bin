@@ -1,4 +1,4 @@
-26.13.1
+26.14.0
 /usr/lib
 /usr/lib/node_modules
 /usr/lib/node_modules/npm
@@ -1715,6 +1715,7 @@
 /usr/lib/node_modules/npm/node_modules/semver/internal/identifiers.js
 /usr/lib/node_modules/npm/node_modules/semver/internal/lrucache.js
 /usr/lib/node_modules/npm/node_modules/semver/internal/re.js
+/usr/lib/node_modules/npm/node_modules/semver/internal/trim-comparator-whitespace.js
 /usr/lib/node_modules/npm/node_modules/semver/internal/constants.js
 /usr/lib/node_modules/npm/node_modules/semver/internal/parse-options.js
 /usr/lib/node_modules/npm/node_modules/semver/ranges
