@@ -1,4 +1,4 @@
-6.8.3
+6.8.4
 /usr/lib/qml/org/kde/plasma/private/bluetooth
 /usr/lib/qml/org/kde/plasma/private/bluetooth/SharedDevicesStateProxyModel.qml
 /usr/lib/qml/org/kde/plasma/private/bluetooth/libbluetoothplugin.so
@@ -357,6 +357,10 @@
 /usr/share/doc/HTML/sl/kcontrol/bluedevil
 /usr/share/doc/HTML/sl/kcontrol/bluedevil/index.docbook
 /usr/share/doc/HTML/sl/kcontrol/bluedevil/index.cache.bz2
+/usr/share/doc/HTML/ar/kcontrol
+/usr/share/doc/HTML/ar/kcontrol/bluedevil
+/usr/share/doc/HTML/ar/kcontrol/bluedevil/index.docbook
+/usr/share/doc/HTML/ar/kcontrol/bluedevil/index.cache.bz2
 /usr/share/doc/HTML/es/kcontrol/bluedevil
 /usr/share/doc/HTML/es/kcontrol/bluedevil/index.docbook
 /usr/share/doc/HTML/es/kcontrol/bluedevil/index.cache.bz2

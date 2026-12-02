@@ -1,4 +1,4 @@
-6.8.3
+6.8.4
 /usr/lib/plugins/kf6/krunner
 /usr/lib/plugins/kf6/krunner/krunner_systemsettings.so
 /usr/share/kglobalaccel
@@ -324,6 +324,10 @@
 /usr/share/doc/HTML/sl/systemsettings
 /usr/share/doc/HTML/sl/systemsettings/index.docbook
 /usr/share/doc/HTML/sl/systemsettings/index.cache.bz2
+/usr/share/doc/HTML/ar
+/usr/share/doc/HTML/ar/systemsettings
+/usr/share/doc/HTML/ar/systemsettings/index.docbook
+/usr/share/doc/HTML/ar/systemsettings/index.cache.bz2
 /usr/share/doc/HTML/es/systemsettings
 /usr/share/doc/HTML/es/systemsettings/index.docbook
 /usr/share/doc/HTML/es/systemsettings/index.cache.bz2

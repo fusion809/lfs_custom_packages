@@ -1,4 +1,4 @@
-6.8.3
+6.8.4
 /usr/lib
 /usr/lib/libKInfoCenterInternal.so
 /usr/lib/qml/org/kde/kinfocenter/private
@@ -620,6 +620,10 @@
 /usr/share/doc/HTML/sr/kinfocenter
 /usr/share/doc/HTML/sr/kinfocenter/index.docbook
 /usr/share/doc/HTML/sr/kinfocenter/index.cache.bz2
+/usr/share/doc/HTML/ar
+/usr/share/doc/HTML/ar/kinfocenter
+/usr/share/doc/HTML/ar/kinfocenter/index.docbook
+/usr/share/doc/HTML/ar/kinfocenter/index.cache.bz2
 /usr/share/doc/HTML/es/kinfocenter
 /usr/share/doc/HTML/es/kinfocenter/index.docbook
 /usr/share/doc/HTML/es/kinfocenter/index.cache.bz2

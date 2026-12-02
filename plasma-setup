@@ -1,4 +1,4 @@
-6.8.3
+6.8.4
 /usr/lib
 /usr/lib/tmpfiles.d
 /usr/lib/tmpfiles.d/plasma-setup-tmpfiles.conf
@@ -234,6 +234,9 @@
 /usr/share/locale/hu
 /usr/share/locale/hu/LC_MESSAGES
 /usr/share/locale/hu/LC_MESSAGES/org.kde.plasmasetup.mo
+/usr/share/locale/bg
+/usr/share/locale/bg/LC_MESSAGES
+/usr/share/locale/bg/LC_MESSAGES/org.kde.plasmasetup.mo
 /usr/share/locale/nl
 /usr/share/locale/nl/LC_MESSAGES
 /usr/share/locale/nl/LC_MESSAGES/org.kde.plasmasetup.mo

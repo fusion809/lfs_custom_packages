@@ -1,4 +1,4 @@
-6.8.3
+6.8.4
 /usr/lib/plugins/plasma/kcms/systemsettings_qwidgets
 /usr/lib/plugins/plasma/kcms/systemsettings_qwidgets/kcm_filetypes.so
 /usr/share/locale
@@ -852,6 +852,14 @@
 /usr/share/doc/HTML/sr/kcontrol6/filetypes
 /usr/share/doc/HTML/sr/kcontrol6/filetypes/index.docbook
 /usr/share/doc/HTML/sr/kcontrol6/filetypes/index.cache.bz2
+/usr/share/doc/HTML/ar
+/usr/share/doc/HTML/ar/kdesu
+/usr/share/doc/HTML/ar/kdesu/index.docbook
+/usr/share/doc/HTML/ar/kdesu/index.cache.bz2
+/usr/share/doc/HTML/ar/kcontrol6
+/usr/share/doc/HTML/ar/kcontrol6/filetypes
+/usr/share/doc/HTML/ar/kcontrol6/filetypes/index.docbook
+/usr/share/doc/HTML/ar/kcontrol6/filetypes/index.cache.bz2
 /usr/share/doc/HTML/es/kdesu
 /usr/share/doc/HTML/es/kdesu/index.docbook
 /usr/share/doc/HTML/es/kdesu/index.cache.bz2
@@ -910,6 +918,8 @@
 /usr/share/man/sl/man1/kdesu.1
 /usr/share/man/sr/man1
 /usr/share/man/sr/man1/kdesu.1
+/usr/share/man/ar/man1
+/usr/share/man/ar/man1/kdesu.1
 /usr/share/man/man1
 /usr/share/man/man1/kdesu.1
 /usr/share/man/nb/man1

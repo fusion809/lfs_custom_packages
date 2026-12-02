@@ -1,4 +1,4 @@
-6.8.3
+6.8.4
 /usr/lib
 /usr/lib/libKWaylandClient.so.6
 /usr/lib/cmake/KWayland
@@ -6,9 +6,9 @@
 /usr/lib/cmake/KWayland/KWaylandTargets-release.cmake
 /usr/lib/cmake/KWayland/KWaylandTargets.cmake
 /usr/lib/cmake/KWayland/KWaylandConfig.cmake
-/usr/lib/libKWaylandClient.so.6.8.3
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/KWaylandClient.pc
+/usr/lib/libKWaylandClient.so.6.8.4
 /usr/share/qlogging-categories6
 /usr/share/qlogging-categories6/kwayland.renamecategories
 /usr/share/qlogging-categories6/kwayland.categories
@@ -56,7 +56,7 @@
 /usr/include/KWayland/KWayland/Client/dataoffer.h
 /usr/include/KWayland/KWayland/Client/textinput.h
 /usr/include/KWayland/KWayland/Client/idleinhibit.h
-/lib/libKWaylandClient.so.6.8.3
+/lib/libKWaylandClient.so.6.8.4
 /lib/libKWaylandClient.so.6
 /lib/libKWaylandClient.so
 /lib/cmake/KWayland/KWaylandConfig.cmake

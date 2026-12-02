@@ -1,4 +1,4 @@
-6.8.3
+6.8.4
 /usr/lib
 /usr/lib/cmake/KPipeWire
 /usr/lib/cmake/KPipeWire/KPipeWireTargets-release.cmake
@@ -24,10 +24,10 @@
 /usr/lib/qml/org/kde/pipewire/libKPipeWireplugin.so
 /usr/lib/qml/org/kde/pipewire/kde-qmlmodule.version
 /usr/lib/libKPipeWireRecord.so.6
-/usr/lib/libKPipeWire.so.6.8.3
-/usr/lib/libKPipeWireMonitor.so.6.8.3
-/usr/lib/libKPipeWireDmaBuf.so.6.8.3
-/usr/lib/libKPipeWireRecord.so.6.8.3
+/usr/lib/libKPipeWireDmaBuf.so.6.8.4
+/usr/lib/libKPipeWireMonitor.so.6.8.4
+/usr/lib/libKPipeWire.so.6.8.4
+/usr/lib/libKPipeWireRecord.so.6.8.4
 /usr/share/locale
 /usr/share/locale/nn
 /usr/share/locale/nn/LC_MESSAGES
@@ -198,13 +198,13 @@
 /usr/include/KPipeWire/PipeWireEncodedStream
 /usr/include/KPipeWire/pipewiresourcestream.h
 /usr/include/KPipeWire/MediaMonitor
-/lib/libKPipeWire.so.6.8.3
+/lib/libKPipeWire.so.6.8.4
 /lib/libKPipeWire.so.6
 /lib/libKPipeWire.so
-/lib/libKPipeWireRecord.so.6.8.3
+/lib/libKPipeWireRecord.so.6.8.4
 /lib/libKPipeWireRecord.so.6
 /lib/libKPipeWireRecord.so
-/lib/libKPipeWireDmaBuf.so.6.8.3
+/lib/libKPipeWireDmaBuf.so.6.8.4
 /lib/libKPipeWireDmaBuf.so.6
 /lib/libKPipeWireDmaBuf.so
 /lib/cmake/KPipeWire/KPipeWireTargets.cmake
@@ -223,6 +223,6 @@
 /lib/qml/org/kde/pipewire/monitor/qmldir
 /lib/qml/org/kde/pipewire/monitor/KPipeWireMonitor.qmltypes
 /lib/qml/org/kde/pipewire/monitor/kde-qmlmodule.version
-/lib/libKPipeWireMonitor.so.6.8.3
+/lib/libKPipeWireMonitor.so.6.8.4
 /lib/libKPipeWireMonitor.so.6
 /lib/libKPipeWireMonitor.so

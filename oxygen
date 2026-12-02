@@ -1,8 +1,9 @@
-6.8.3
+6.8.4
 /usr/lib
 /usr/lib/liboxygenstyleconfig6.so.6
 /usr/lib/liboxygenstyle6.so.6
-/usr/lib/liboxygenstyleconfig6.so.6.8.3
+/usr/lib/liboxygenstyleconfig6.so.6.8.4
+/usr/lib/liboxygenstyle6.so.6.8.4
 /usr/lib/plugins/kstyle_config
 /usr/lib/plugins/kstyle_config/kstyle_oxygen_config.so
 /usr/lib/plugins/org.kde.kdecoration3.kcm
@@ -11,7 +12,6 @@
 /usr/lib/plugins/org.kde.kdecoration3/org.kde.oxygen.so
 /usr/lib/plugins/styles
 /usr/lib/plugins/styles/oxygen6.so
-/usr/lib/liboxygenstyle6.so.6.8.3
 /usr/share/color-schemes
 /usr/share/color-schemes/OxygenDark.colors
 /usr/share/color-schemes/OxygenCold.colors
@@ -1863,9 +1863,9 @@
 /usr/bin
 /usr/bin/oxygen-demo6
 /usr/bin/oxygen-settings6
-/lib/liboxygenstyle6.so.6.8.3
+/lib/liboxygenstyle6.so.6.8.4
 /lib/liboxygenstyle6.so.6
-/lib/liboxygenstyleconfig6.so.6.8.3
+/lib/liboxygenstyleconfig6.so.6.8.4
 /lib/liboxygenstyleconfig6.so.6
 /lib/plugins/styles/oxygen6.so
 /lib/plugins/kstyle_config/kstyle_oxygen_config.so

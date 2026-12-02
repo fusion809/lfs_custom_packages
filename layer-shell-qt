@@ -1,11 +1,11 @@
-6.8.3
+6.8.4
 /usr/lib
 /usr/lib/cmake/LayerShellQt
 /usr/lib/cmake/LayerShellQt/LayerShellQtTargets.cmake
 /usr/lib/cmake/LayerShellQt/LayerShellQtConfigVersion.cmake
 /usr/lib/cmake/LayerShellQt/LayerShellQtTargets-release.cmake
 /usr/lib/cmake/LayerShellQt/LayerShellQtConfig.cmake
-/usr/lib/libLayerShellQtInterface.so.6.8.3
+/usr/lib/libLayerShellQtInterface.so.6.8.4
 /usr/lib/libLayerShellQtInterface.so.6
 /usr/lib/qml/org/kde/layershell
 /usr/lib/qml/org/kde/layershell/LayerShellQtQml.qmltypes
@@ -21,7 +21,7 @@
 /usr/include/LayerShellQt/Shell
 /usr/include/LayerShellQt/window.h
 /lib/plugins/wayland-shell-integration/liblayer-shell.so
-/lib/libLayerShellQtInterface.so.6.8.3
+/lib/libLayerShellQtInterface.so.6.8.4
 /lib/libLayerShellQtInterface.so.6
 /lib/libLayerShellQtInterface.so
 /lib/qml/org/kde/layershell/libLayerShellQtQml.so

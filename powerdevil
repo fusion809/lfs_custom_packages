@@ -1,6 +1,5 @@
-6.8.3
+6.8.4
 /usr/lib
-/usr/lib/libpowerdevilcore.so.6.8.3
 /usr/lib/qml/org/kde/plasma/private/batterymonitor
 /usr/lib/qml/org/kde/plasma/private/batterymonitor/libbatterymonitorplugin.so
 /usr/lib/qml/org/kde/plasma/private/batterymonitor/batterymonitorplugin.qmltypes
@@ -14,6 +13,7 @@
 /usr/lib/systemd/user
 /usr/lib/systemd/user/plasma-powerdevil.service
 /usr/lib/libpowerdevilcore.so.2
+/usr/lib/libpowerdevilcore.so.6.8.4
 /usr/lib/plugins/plasma/kcms/systemsettings
 /usr/lib/plugins/plasma/kcms/systemsettings/kcm_powerdevilprofilesconfig.so
 /usr/lib/plugins/plasma/kcms/systemsettings/kcm_mobile_power.so
@@ -167,6 +167,7 @@
 /usr/share/locale/ro/LC_MESSAGES/plasma_runner_powerdevil.mo
 /usr/share/locale/sr@ijekavian
 /usr/share/locale/sr@ijekavian/LC_MESSAGES
+/usr/share/locale/sr@ijekavian/LC_MESSAGES/kcm_mobile_power.mo
 /usr/share/locale/sr@ijekavian/LC_MESSAGES/plasma_applet_org.kde.plasma.battery.mo
 /usr/share/locale/sr@ijekavian/LC_MESSAGES/kcm_powerdevilprofilesconfig.mo
 /usr/share/locale/sr@ijekavian/LC_MESSAGES/plasma_applet_org.kde.plasma.brightness.mo
@@ -190,6 +191,7 @@
 /usr/share/locale/fr/LC_MESSAGES/plasma_runner_powerdevil.mo
 /usr/share/locale/sr@latin
 /usr/share/locale/sr@latin/LC_MESSAGES
+/usr/share/locale/sr@latin/LC_MESSAGES/kcm_mobile_power.mo
 /usr/share/locale/sr@latin/LC_MESSAGES/plasma_applet_org.kde.plasma.battery.mo
 /usr/share/locale/sr@latin/LC_MESSAGES/kcm_powerdevilprofilesconfig.mo
 /usr/share/locale/sr@latin/LC_MESSAGES/plasma_applet_org.kde.plasma.brightness.mo
@@ -240,6 +242,7 @@
 /usr/share/locale/uk/LC_MESSAGES/plasma_runner_powerdevil.mo
 /usr/share/locale/sr@ijekavianlatin
 /usr/share/locale/sr@ijekavianlatin/LC_MESSAGES
+/usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kcm_mobile_power.mo
 /usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/plasma_applet_org.kde.plasma.battery.mo
 /usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kcm_powerdevilprofilesconfig.mo
 /usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/plasma_applet_org.kde.plasma.brightness.mo
@@ -276,6 +279,7 @@
 /usr/share/locale/mai/LC_MESSAGES/plasma_runner_powerdevil.mo
 /usr/share/locale/sr
 /usr/share/locale/sr/LC_MESSAGES
+/usr/share/locale/sr/LC_MESSAGES/kcm_mobile_power.mo
 /usr/share/locale/sr/LC_MESSAGES/plasma_applet_org.kde.plasma.battery.mo
 /usr/share/locale/sr/LC_MESSAGES/kcm_powerdevilprofilesconfig.mo
 /usr/share/locale/sr/LC_MESSAGES/plasma_applet_org.kde.plasma.brightness.mo
@@ -677,6 +681,10 @@
 /usr/share/doc/HTML/de/kcontrol/powerdevil
 /usr/share/doc/HTML/de/kcontrol/powerdevil/index.docbook
 /usr/share/doc/HTML/de/kcontrol/powerdevil/index.cache.bz2
+/usr/share/doc/HTML/ar/kcontrol
+/usr/share/doc/HTML/ar/kcontrol/powerdevil
+/usr/share/doc/HTML/ar/kcontrol/powerdevil/index.docbook
+/usr/share/doc/HTML/ar/kcontrol/powerdevil/index.cache.bz2
 /usr/share/doc/HTML/es/kcontrol/powerdevil
 /usr/share/doc/HTML/es/kcontrol/powerdevil/index.docbook
 /usr/share/doc/HTML/es/kcontrol/powerdevil/index.cache.bz2
@@ -729,7 +737,7 @@
 /lib/plugins/powerdevil/action/powerdevil_dpmsaction.so
 /lib/plugins/powerdevil/action/powerdevil_powerprofileaction.so
 /lib/plugins/powerdevil/action/powerdevil_handlebuttoneventsaction.so
-/lib/libpowerdevilcore.so.6.8.3
+/lib/libpowerdevilcore.so.6.8.4
 /lib/libpowerdevilcore.so.2
 /lib/libpowerdevilcore.so
 /lib/systemd/user/plasma-powerdevil.service

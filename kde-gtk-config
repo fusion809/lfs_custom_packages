@@ -1,11 +1,9 @@
-6.8.3
-/usr/lib
+6.8.4
 /usr/lib/kconf_update_bin
 /usr/lib/kconf_update_bin/remove_deprecated_gtk4_option_v2
 /usr/lib/kconf_update_bin/gtk_theme
 /usr/lib/plugins/kf6/kded
 /usr/lib/plugins/kf6/kded/gtkconfig.so
-/usr/lib/gtk-3.0
 /usr/lib/gtk-3.0/modules
 /usr/lib/gtk-3.0/modules/libcolorreload-gtk-module.so
 /usr/lib/gtk-3.0/modules/libwindow-decorations-gtk-module.so

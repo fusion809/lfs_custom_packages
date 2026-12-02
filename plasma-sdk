@@ -1,4 +1,4 @@
-6.8.3
+6.8.4
 /usr/lib/plugins/kf6/ktexteditor
 /usr/lib/plugins/kf6/ktexteditor/iconexplorerplugin.so
 /usr/share/metainfo
@@ -654,6 +654,10 @@
 /usr/share/man/sl/man1
 /usr/share/man/sl/man1/plasmaengineexplorer.1
 /usr/share/man/sl/man1/plasmoidviewer.1
+/usr/share/man/ar/man1
+/usr/share/man/ar/man1/plasmaengineexplorer.1
+/usr/share/man/ar/man1/plasmoidviewer.1
+/usr/share/man/ar/man1/kqml.1
 /usr/share/man/man1
 /usr/share/man/man1/plasmaengineexplorer.1
 /usr/share/man/man1/plasmoidviewer.1

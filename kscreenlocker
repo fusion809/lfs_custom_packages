@@ -1,4 +1,4 @@
-6.8.3
+6.8.4
 /usr/lib
 /usr/lib/cmake/KScreenLocker
 /usr/lib/cmake/KScreenLocker/KScreenLockerConfigVersion.cmake
@@ -13,7 +13,7 @@
 /usr/lib/libKScreenLocker.so.6
 /usr/lib/plugins/plasma/kcms/systemsettings
 /usr/lib/plugins/plasma/kcms/systemsettings/kcm_screenlocker.so
-/usr/lib/libKScreenLocker.so.6.8.3
+/usr/lib/libKScreenLocker.so.6.8.4
 /usr/share/locale
 /usr/share/locale/nn
 /usr/share/locale/nn/LC_MESSAGES
@@ -338,7 +338,7 @@
 /lib/qml/org/kde/kscreenlocker/kscreenlocker_greet.qmltypes
 /lib/plugins/plasma/kcms/systemsettings/kcm_screenlocker.so
 /lib/cmake/ScreenSaverDBusInterface/ScreenSaverDBusInterfaceConfig.cmake
-/lib/libKScreenLocker.so.6.8.3
+/lib/libKScreenLocker.so.6.8.4
 /lib/libKScreenLocker.so.6
 /lib/libKScreenLocker.so
 /lib/cmake/KScreenLocker/KScreenLockerTargets.cmake
