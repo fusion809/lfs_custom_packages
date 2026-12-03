@@ -1,4 +1,4 @@
-3.4.20
+3.4.22
 /usr/lib
 /usr/lib/cmake/SDL3
 /usr/lib/cmake/SDL3/SDL3ConfigVersion.cmake
@@ -7,7 +7,7 @@
 /usr/lib/cmake/SDL3/SDL3sharedTargets-release.cmake
 /usr/lib/cmake/SDL3/SDL3headersTargets.cmake
 /usr/lib/libSDL3.so.0
-/usr/lib/libSDL3.so.0.4.20
+/usr/lib/libSDL3.so.0.4.22
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/sdl3.pc
 /usr/share/licenses/SDL3/LICENSE.txt
@@ -88,7 +88,7 @@
 /usr/include/SDL3/SDL_hidapi.h
 /usr/include/SDL3/SDL_mouse.h
 /lib/pkgconfig/sdl3.pc
-/lib/libSDL3.so.0.4.20
+/lib/libSDL3.so.0.4.22
 /lib/libSDL3.so.0
 /lib/libSDL3.so
 /lib/cmake/SDL3/SDL3headersTargets.cmake

@@ -1,6 +1,6 @@
-9.2.1439
+9.2.1456
 /usr/share/doc
-/usr/share/doc/vim-9.2.1439
+/usr/share/doc/vim-9.2.1456
 /usr/share/man/ja/man1/vimdiff.1
 /usr/share/man/ja/man1/xxd.1
 /usr/share/man/ja/man1/vim.1
@@ -1262,6 +1262,7 @@
 /usr/share/vim/vim92/spell/en.ascii.spl
 /usr/share/vim/vim92/spell/en.latin1.spl
 /usr/share/vim/vim92/scripts.vim
+/usr/share/vim/vim92/indent
 /usr/share/vim/vim92/indent/beancount.vim
 /usr/share/vim/vim92/indent/raml.vim
 /usr/share/vim/vim92/indent/fish.vim
@@ -1308,6 +1309,7 @@
 /usr/share/vim/vim92/indent/cabal.vim
 /usr/share/vim/vim92/indent/ishd.vim
 /usr/share/vim/vim92/indent/cmake.vim
+/usr/share/vim/vim92/indent/swift.vim
 /usr/share/vim/vim92/indent/luau.vim
 /usr/share/vim/vim92/indent/xhtml.vim
 /usr/share/vim/vim92/indent/clojure.vim
@@ -2625,7 +2627,6 @@
 /usr/share/vim/vim92/tools/vimspell.sh
 /usr/share/vim/vim92/tools/efm_filter.pl
 /usr/share/vim/vim92/tools/xcmdsrv_client.c
-/usr/bin
 /usr/bin/gvimtutor
 /usr/bin/xxd
 /usr/bin/vimtutor
