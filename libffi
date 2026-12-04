@@ -1,11 +1,11 @@
-3.8.2
+3.8.3
 /usr/lib
-/usr/lib/libffi.so.8.5.2
 /usr/lib/libffi.so
 /usr/lib/libffi.la
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/libffi.pc
 /usr/lib/libffi.so.8
+/usr/lib/libffi.so.8.5.3
 /usr/share/man/man3
 /usr/share/man/man3/ffi.3
 /usr/share/man/man3/ffi_call.3
