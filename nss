@@ -1,4 +1,4 @@
-3.134
+3.135
 /usr/lib
 /usr/lib/libfreebl3.chk
 /usr/lib/libnsssysinit.so
@@ -18,7 +18,6 @@
 /usr/lib/libnssutil3.so
 /usr/lib/libfreeblpriv3.chk
 /usr/lib/libfreeblpriv3.so
-/usr/include/nss
 /usr/include/nss/pkix_pl_httpcertstore.h
 /usr/include/nss/base.h
 /usr/include/nss/devt.h
@@ -211,7 +210,6 @@
 /usr/include/nss/pkcs11t.h
 /usr/include/nss/nssb64t.h
 /usr/include/nss/keyi.h
-/usr/include/nss/mozpkix
 /usr/include/nss/mozpkix/pkixc.h
 /usr/include/nss/mozpkix/Time.h
 /usr/include/nss/mozpkix/Result.h
