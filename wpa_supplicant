@@ -1,4 +1,4 @@
-2.12.1
+2.12.2
 /usr/lib/systemd/system
 /usr/lib/systemd/system/wpa_supplicant@.service
 /usr/lib/systemd/system/wpa_supplicant-nl80211@.service
