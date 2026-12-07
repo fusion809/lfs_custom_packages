@@ -1,4 +1,4 @@
-2.7.16
+2.7.17
 /usr/lib
 /usr/lib/libfl.la
 /usr/lib/libfl.so.2
@@ -63,12 +63,12 @@
 /usr/share/locale/pl/LC_MESSAGES
 /usr/share/locale/pl/LC_MESSAGES/flex.mo
 /usr/share/doc
-/usr/share/doc/flex-2.7.16
-/usr/share/doc/flex-2.7.16/COPYING
-/usr/share/doc/flex-2.7.16/AUTHORS
-/usr/share/doc/flex-2.7.16/ONEWS
-/usr/share/doc/flex-2.7.16/README.md
-/usr/share/doc/flex-2.7.16/NEWS
+/usr/share/doc/flex-2.7.17
+/usr/share/doc/flex-2.7.17/COPYING
+/usr/share/doc/flex-2.7.17/AUTHORS
+/usr/share/doc/flex-2.7.17/ONEWS
+/usr/share/doc/flex-2.7.17/README.md
+/usr/share/doc/flex-2.7.17/NEWS
 /usr/share/man/man1
 /usr/share/man/man1/flex.1
 /usr/share/man/man1/lex.1
