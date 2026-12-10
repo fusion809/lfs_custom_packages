@@ -1,7 +1,7 @@
-26.08.3
+26.12.0
 /usr/lib
-/usr/lib/libkonsoleapp.so.26.08.3
-/usr/lib/libkonsoleprivate.so.26.08.3
+/usr/lib/libkonsoleprivate.so.26.12.0
+/usr/lib/libkonsoleapp.so.26.12.0
 /usr/lib/plugins/kf6/parts
 /usr/lib/plugins/kf6/parts/konsolepart.so
 /usr/lib/plugins/konsoleplugins
@@ -298,6 +298,8 @@
 /usr/share/locale/te/LC_MESSAGES/konsole.mo
 /usr/share/knotifications6
 /usr/share/knotifications6/konsole.notifyrc
+/usr/share/config.kcfg
+/usr/share/config.kcfg/konsole.kcfg
 /usr/share/qlogging-categories6
 /usr/share/qlogging-categories6/konsole.categories
 /usr/share/doc/HTML/en/konsole
@@ -331,6 +333,10 @@
 /usr/share/doc/HTML/sr/konsole
 /usr/share/doc/HTML/sr/konsole/index.docbook
 /usr/share/doc/HTML/sr/konsole/index.cache.bz2
+/usr/share/doc/HTML/ar
+/usr/share/doc/HTML/ar/konsole
+/usr/share/doc/HTML/ar/konsole/index.docbook
+/usr/share/doc/HTML/ar/konsole/index.cache.bz2
 /usr/share/doc/HTML/zh_CN/konsole
 /usr/share/doc/HTML/zh_CN/konsole/index.docbook
 /usr/share/doc/HTML/zh_CN/konsole/index.cache.bz2
@@ -362,8 +368,8 @@
 /usr/bin/konsole
 /lib/plugins/konsoleplugins/konsole_sshmanagerplugin.so
 /lib/plugins/konsoleplugins/konsole_quickcommandsplugin.so
-/lib/libkonsoleprivate.so.26.08.3
-/lib/libkonsoleapp.so.26.08.3
+/lib/libkonsoleprivate.so.26.12.0
+/lib/libkonsoleapp.so.26.12.0
 /bin/konsole
 /lib/plugins/kf6/parts/konsolepart.so
 /bin/konsoleprofile
