@@ -1,4 +1,4 @@
-3.8.0
+3.8.1
 /usr/lib/frei0r-1
 /usr/lib/frei0r-1/balanc0r.so
 /usr/lib/frei0r-1/rgbsplit0r.so
@@ -177,6 +177,7 @@
 /usr/include/frei0r.hpp
 /usr/include/frei0r
 /usr/include/frei0r/colorspace.h
+/usr/include/frei0r/rgba.h
 /usr/include/frei0r/cfc.h
 /usr/include/frei0r/bundle.h
 /usr/include/frei0r/math.h
