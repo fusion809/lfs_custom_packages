@@ -1,4 +1,4 @@
-26.08.3
+26.12.0
 /usr/lib/plugins/plasma/applets
 /usr/lib/plugins/plasma/applets/org.kde.plasma.kweather_1x4.so
 /usr/lib/plugins/kf6/krunner
@@ -35,12 +35,18 @@
 /usr/share/locale/et
 /usr/share/locale/et/LC_MESSAGES
 /usr/share/locale/et/LC_MESSAGES/kweather.mo
+/usr/share/locale/sr@ijekavian
+/usr/share/locale/sr@ijekavian/LC_MESSAGES
+/usr/share/locale/sr@ijekavian/LC_MESSAGES/kweather.mo
 /usr/share/locale/en_GB
 /usr/share/locale/en_GB/LC_MESSAGES
 /usr/share/locale/en_GB/LC_MESSAGES/kweather.mo
 /usr/share/locale/fr
 /usr/share/locale/fr/LC_MESSAGES
 /usr/share/locale/fr/LC_MESSAGES/kweather.mo
+/usr/share/locale/sr@latin
+/usr/share/locale/sr@latin/LC_MESSAGES
+/usr/share/locale/sr@latin/LC_MESSAGES/kweather.mo
 /usr/share/locale/eo
 /usr/share/locale/eo/LC_MESSAGES
 /usr/share/locale/eo/LC_MESSAGES/kweather.mo
@@ -53,6 +59,9 @@
 /usr/share/locale/uk
 /usr/share/locale/uk/LC_MESSAGES
 /usr/share/locale/uk/LC_MESSAGES/kweather.mo
+/usr/share/locale/sr@ijekavianlatin
+/usr/share/locale/sr@ijekavianlatin/LC_MESSAGES
+/usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kweather.mo
 /usr/share/locale/de
 /usr/share/locale/de/LC_MESSAGES
 /usr/share/locale/de/LC_MESSAGES/kweather.mo
@@ -62,6 +71,9 @@
 /usr/share/locale/cs
 /usr/share/locale/cs/LC_MESSAGES
 /usr/share/locale/cs/LC_MESSAGES/kweather.mo
+/usr/share/locale/sr
+/usr/share/locale/sr/LC_MESSAGES
+/usr/share/locale/sr/LC_MESSAGES/kweather.mo
 /usr/share/locale/ar
 /usr/share/locale/ar/LC_MESSAGES
 /usr/share/locale/ar/LC_MESSAGES/kweather.mo

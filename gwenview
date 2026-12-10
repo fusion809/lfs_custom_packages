@@ -1,4 +1,4 @@
-26.08.3
+26.12.0
 /usr/lib
 /usr/lib/plugins/kf6/parts
 /usr/lib/plugins/kf6/parts/gvpart.so
@@ -29,7 +29,6 @@
 /usr/share/icons/hicolor/32x32/actions/document-share.png
 /usr/share/icons/hicolor/32x32/apps
 /usr/share/icons/hicolor/32x32/apps/gwenview.png
-/usr/share/icons/hicolor/16x16
 /usr/share/icons/hicolor/16x16/actions
 /usr/share/icons/hicolor/16x16/actions/document-share.png
 /usr/share/icons/hicolor/16x16/apps
@@ -254,6 +253,9 @@
 /usr/share/solid/actions
 /usr/share/solid/actions/gwenview_importer_camera.desktop
 /usr/share/solid/actions/gwenview_importer.desktop
+/usr/share/config.kcfg
+/usr/share/config.kcfg/gwenview-importer.kcfg
+/usr/share/config.kcfg/gwenviewconfig.kcfg
 /usr/share/qlogging-categories6
 /usr/share/qlogging-categories6/gwenview.categories
 /usr/share/doc/HTML/en/gwenview
@@ -316,6 +318,10 @@
 /usr/share/doc/HTML/sr/gwenview
 /usr/share/doc/HTML/sr/gwenview/index.docbook
 /usr/share/doc/HTML/sr/gwenview/index.cache.bz2
+/usr/share/doc/HTML/ar
+/usr/share/doc/HTML/ar/gwenview
+/usr/share/doc/HTML/ar/gwenview/index.docbook
+/usr/share/doc/HTML/ar/gwenview/index.cache.bz2
 /usr/share/doc/HTML/es/gwenview
 /usr/share/doc/HTML/es/gwenview/index.docbook
 /usr/share/doc/HTML/es/gwenview/index.cache.bz2
