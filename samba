@@ -1,4 +1,4 @@
-4.25.2
+4.25.3
 /usr/lib
 /usr/lib/libndr-standard.so.0.0.1
 /usr/lib/libndr-krb5pac.so.0.0.1
@@ -21,7 +21,7 @@
 /usr/lib/python3.15/site-packages/samba
 /usr/lib/python3.15/site-packages/samba/hresult.cpython-315-x86_64-linux-gnu.so
 /usr/lib/python3.15/site-packages/samba/netcmd
-/usr/lib/python3.15/site-packages/samba/netcmd/ntacl.py
+/usr/lib/python3.15/site-packages/samba/netcmd/testparm.py
 /usr/lib/python3.15/site-packages/samba/credentials.cpython-315-x86_64-linux-gnu.so
 /usr/lib/python3.15/site-packages/samba/gensec.cpython-315-x86_64-linux-gnu.so
 /usr/lib/python3.15/site-packages/samba/smbconf.cpython-315-x86_64-linux-gnu.so
@@ -42,19 +42,6 @@
 /usr/lib/python3.15/site-packages/samba/gpo.cpython-315-x86_64-linux-gnu.so
 /usr/lib/python3.15/site-packages/samba/dsdb_dns.cpython-315-x86_64-linux-gnu.so
 /usr/lib/python3.15/site-packages/samba/net_s3.cpython-315-x86_64-linux-gnu.so
-/usr/lib/python3.15/site-packages/samba/tests
-/usr/lib/python3.15/site-packages/samba/tests/samba_tool
-/usr/lib/python3.15/site-packages/samba/tests/samba_tool/ntacl.py
-/usr/lib/python3.15/site-packages/samba/tests/libsmb-basic.py
-/usr/lib/python3.15/site-packages/samba/tests/dcerpc
-/usr/lib/python3.15/site-packages/samba/tests/dcerpc/rpcecho.py
-/usr/lib/python3.15/site-packages/samba/tests/prefork_restart.py
-/usr/lib/python3.15/site-packages/samba/tests/krb5
-/usr/lib/python3.15/site-packages/samba/tests/krb5/kdc_base_test.py
-/usr/lib/python3.15/site-packages/samba/tests/krb5/kpasswd_tests.py
-/usr/lib/python3.15/site-packages/samba/tests/libsmb_lock.py
-/usr/lib/python3.15/site-packages/samba/tests/blackbox
-/usr/lib/python3.15/site-packages/samba/tests/blackbox/durable_file_id.py
 /usr/lib/python3.15/site-packages/samba/auth.cpython-315-x86_64-linux-gnu.so
 /usr/lib/python3.15/site-packages/samba/dcerpc
 /usr/lib/python3.15/site-packages/samba/dcerpc/lsa.cpython-315-x86_64-linux-gnu.so
@@ -322,7 +309,6 @@
 /usr/lib/samba/libngtcp2-private-samba.so
 /usr/lib/samba/libclidns-private-samba.so
 /usr/lib/libsamba-errors.so.1.0.0
-/usr/lib/libndr.so
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/ndr_krb5pac.pc
 /usr/lib/pkgconfig/smbclient.pc
@@ -336,7 +322,6 @@
 /usr/lib/security/pam_winbind.so
 /usr/lib/libndr-nbt.so.0.0.1
 /usr/lib/libsmbconf.so.0.0.1
-/usr/lib/libndr.so.6
 /usr/lib/libsmbclient.so.0.8.1
 /usr/share/locale/ja/LC_MESSAGES
 /usr/share/locale/ja/LC_MESSAGES/pam_winbind.mo
