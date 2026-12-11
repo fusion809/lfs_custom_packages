@@ -1,11 +1,12 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6NotifyConfig
 /usr/lib/cmake/KF6NotifyConfig/KF6NotifyConfigTargets-release.cmake
 /usr/lib/cmake/KF6NotifyConfig/KF6NotifyConfigTargets.cmake
 /usr/lib/cmake/KF6NotifyConfig/KF6NotifyConfigConfigVersion.cmake
 /usr/lib/cmake/KF6NotifyConfig/KF6NotifyConfigConfig.cmake
-/usr/lib/libKF6NotifyConfig.so.6.32.0
+/usr/lib/libKF6NotifyConfig.so.6
+/usr/lib/libKF6NotifyConfig.so.6.33.0
 /usr/share/locale
 /usr/share/locale/ms
 /usr/share/locale/ms/LC_MESSAGES
@@ -320,7 +321,7 @@
 /usr/include/KF6/KNotifyConfig/KNotifyConfigWidget
 /usr/include/KF6/KNotifyConfig/knotifyconfig_version.h
 /usr/include/KF6/KNotifyConfig/knotifyconfig_export.h
-/lib/libKF6NotifyConfig.so.6.32.0
+/lib/libKF6NotifyConfig.so.6.33.0
 /lib/libKF6NotifyConfig.so.6
 /lib/libKF6NotifyConfig.so
 /lib/cmake/KF6NotifyConfig/KF6NotifyConfigConfig.cmake

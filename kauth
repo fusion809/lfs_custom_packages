@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6Auth
 /usr/lib/cmake/KF6Auth/KF6AuthToolsTargets.cmake
@@ -8,11 +8,11 @@
 /usr/lib/cmake/KF6Auth/KF6AuthTargets-release.cmake
 /usr/lib/cmake/KF6Auth/KF6AuthConfigVersion.cmake
 /usr/lib/cmake/KF6Auth/KF6AuthTargets.cmake
-/usr/lib/libKF6AuthCore.so.6.32.0
 /usr/lib/plugins/kf6/kauth/helper
 /usr/lib/plugins/kf6/kauth/helper/kauth_helper_plugin.so
 /usr/lib/plugins/kf6/kauth/backend
 /usr/lib/plugins/kf6/kauth/backend/kauth_backend_plugin.so
+/usr/lib/libKF6AuthCore.so.6.33.0
 /usr/lib/libKF6AuthCore.so.6
 /usr/share/locale/ms/LC_MESSAGES
 /usr/share/locale/ms/LC_MESSAGES/kauth6_qt.qm
@@ -241,7 +241,7 @@
 /usr/include/KF6/KAuthCore/KAuth/ActionReply
 /usr/include/KF6/KAuth
 /usr/include/KF6/KAuth/kauth_version.h
-/lib/libKF6AuthCore.so.6.32.0
+/lib/libKF6AuthCore.so.6.33.0
 /lib/libKF6AuthCore.so.6
 /lib/libKF6AuthCore.so
 /lib/plugins/kf6/kauth/backend/kauth_backend_plugin.so

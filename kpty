@@ -1,12 +1,12 @@
-6.32.0
+6.33.0
 /usr/lib
-/usr/lib/libKF6Pty.so.6.32.0
 /usr/lib/cmake/KF6Pty
 /usr/lib/cmake/KF6Pty/KF6PtyConfig.cmake
 /usr/lib/cmake/KF6Pty/KF6PtyConfigVersion.cmake
 /usr/lib/cmake/KF6Pty/KF6PtyTargets.cmake
 /usr/lib/cmake/KF6Pty/KF6PtyTargets-release.cmake
 /usr/lib/libKF6Pty.so.6
+/usr/lib/libKF6Pty.so.6.33.0
 /usr/share/locale
 /usr/share/locale/ms
 /usr/share/locale/ms/LC_MESSAGES
@@ -325,7 +325,7 @@
 /usr/include/KF6/KPty/kptyprocess.h
 /usr/include/KF6/KPty/kpty_version.h
 /usr/include/KF6/KPty/kptydevice.h
-/lib/libKF6Pty.so.6.32.0
+/lib/libKF6Pty.so.6.33.0
 /lib/libKF6Pty.so.6
 /lib/libKF6Pty.so
 /lib/cmake/KF6Pty/KF6PtyConfig.cmake

@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6CoreAddons
 /usr/lib/cmake/KF6CoreAddons/KF6CoreAddonsMacros.cmake
@@ -6,13 +6,13 @@
 /usr/lib/cmake/KF6CoreAddons/KF6CoreAddonsTargets.cmake
 /usr/lib/cmake/KF6CoreAddons/KF6CoreAddonsConfig.cmake
 /usr/lib/cmake/KF6CoreAddons/KF6CoreAddonsTargets-release.cmake
-/usr/lib/libKF6CoreAddons.so.6.32.0
 /usr/lib/libKF6CoreAddons.so.6
 /usr/lib/qml/org/kde/coreaddons
 /usr/lib/qml/org/kde/coreaddons/kcoreaddonsplugin.qmltypes
 /usr/lib/qml/org/kde/coreaddons/libkcoreaddonsplugin.so
 /usr/lib/qml/org/kde/coreaddons/qmldir
 /usr/lib/qml/org/kde/coreaddons/kde-qmlmodule.version
+/usr/lib/libKF6CoreAddons.so.6.33.0
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/KF6CoreAddons.pc
 /usr/share/locale/ms/LC_MESSAGES
@@ -1452,12 +1452,15 @@
 /usr/include/KF6/KCoreAddons/klistopenfilesjob.h
 /usr/include/KF6/KCoreAddons/kpluginmetadata.h
 /usr/include/KF6/KCoreAddons/KJsonUtils
+/usr/include/KF6/KCoreAddons/KNarrow
 /usr/include/KF6/KCoreAddons/KFuzzyMatcher
+/usr/include/KF6/KCoreAddons/kfiledescriptor.h
 /usr/include/KF6/KCoreAddons/kcompositejob.h
 /usr/include/KF6/KCoreAddons/kfilesystemtype.h
 /usr/include/KF6/KCoreAddons/kaboutdata.h
 /usr/include/KF6/KCoreAddons/kdirwatch.h
 /usr/include/KF6/KCoreAddons/KCoreAddons
+/usr/include/KF6/KCoreAddons/KFileDescriptor
 /usr/include/KF6/KCoreAddons/KJobTrackerInterface
 /usr/include/KF6/KCoreAddons/KProcess
 /usr/include/KF6/KCoreAddons/kfuzzymatcher.h
@@ -1479,6 +1482,7 @@
 /usr/include/KF6/KCoreAddons/KAboutLicense
 /usr/include/KF6/KCoreAddons/KFileUtils
 /usr/include/KF6/KCoreAddons/kprocesslist.h
+/usr/include/KF6/KCoreAddons/knarrow.h
 /usr/include/KF6/KCoreAddons/KSafeStringError
 /usr/include/KF6/KCoreAddons/KNetworkMounts
 /usr/include/KF6/KCoreAddons/klibexec.h
@@ -1491,7 +1495,7 @@
 /usr/include/KF6/KCoreAddons/kautosavefile.h
 /usr/include/KF6/KCoreAddons/kmemoryinfo.h
 /usr/include/KF6/KCoreAddons/kruntimeplatform.h
-/lib/libKF6CoreAddons.so.6.32.0
+/lib/libKF6CoreAddons.so.6.33.0
 /lib/libKF6CoreAddons.so.6
 /lib/libKF6CoreAddons.so
 /lib/qml/org/kde/coreaddons/libkcoreaddonsplugin.so

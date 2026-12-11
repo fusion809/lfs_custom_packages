@@ -1,11 +1,11 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6Archive
 /usr/lib/cmake/KF6Archive/KF6ArchiveConfig.cmake
 /usr/lib/cmake/KF6Archive/KF6ArchiveTargets.cmake
 /usr/lib/cmake/KF6Archive/KF6ArchiveConfigVersion.cmake
 /usr/lib/cmake/KF6Archive/KF6ArchiveTargets-release.cmake
-/usr/lib/libKF6Archive.so.6.32.0
+/usr/lib/libKF6Archive.so.6.33.0
 /usr/lib/libKF6Archive.so.6
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/KF6Archive.pc
@@ -129,7 +129,7 @@
 /usr/include/KF6/KArchive/karchive_export.h
 /usr/include/KF6/KArchive/KArchive
 /usr/include/KF6/KArchive/kar.h
-/lib/libKF6Archive.so.6.32.0
+/lib/libKF6Archive.so.6.33.0
 /lib/libKF6Archive.so.6
 /lib/libKF6Archive.so
 /lib/cmake/KF6Archive/KF6ArchiveConfig.cmake

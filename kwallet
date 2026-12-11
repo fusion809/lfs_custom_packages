@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/libKF6WalletBackend.so.6
 /usr/lib/cmake/KF6Wallet
@@ -6,8 +6,8 @@
 /usr/lib/cmake/KF6Wallet/KF6WalletConfigVersion.cmake
 /usr/lib/cmake/KF6Wallet/KF6WalletTargets.cmake
 /usr/lib/cmake/KF6Wallet/KF6WalletConfig.cmake
-/usr/lib/libKF6WalletBackend.so.6.32.0
-/usr/lib/libKF6Wallet.so.6.32.0
+/usr/lib/libKF6Wallet.so.6.33.0
+/usr/lib/libKF6WalletBackend.so.6.33.0
 /usr/lib/libKF6Wallet.so.6
 /usr/share/locale
 /usr/share/locale/ms
@@ -339,14 +339,14 @@
 /usr/bin/ksecretd
 /usr/bin/kwalletd6
 /usr/bin/kwallet-query
-/lib/libKF6Wallet.so.6.32.0
+/lib/libKF6Wallet.so.6.33.0
 /lib/libKF6Wallet.so.6
 /lib/libKF6Wallet.so
 /lib/cmake/KF6Wallet/KF6WalletConfig.cmake
 /lib/cmake/KF6Wallet/KF6WalletConfigVersion.cmake
 /lib/cmake/KF6Wallet/KF6WalletTargets.cmake
 /lib/cmake/KF6Wallet/KF6WalletTargets-release.cmake
-/lib/libKF6WalletBackend.so.6.32.0
+/lib/libKF6WalletBackend.so.6.33.0
 /lib/libKF6WalletBackend.so.6
 /bin/ksecretd
 /bin/kwalletd6

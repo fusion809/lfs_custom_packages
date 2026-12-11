@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6Notifications
 /usr/lib/cmake/KF6Notifications/KF6NotificationsConfigVersion.cmake
@@ -10,7 +10,7 @@
 /usr/lib/qml/org/kde/notification/knotificationqmlplugin.qmltypes
 /usr/lib/qml/org/kde/notification/qmldir
 /usr/lib/qml/org/kde/notification/kde-qmlmodule.version
-/usr/lib/libKF6Notifications.so.6.32.0
+/usr/lib/libKF6Notifications.so.6.33.0
 /usr/lib/libKF6Notifications.so.6
 /usr/share/qlogging-categories6
 /usr/share/qlogging-categories6/knotifications.categories
@@ -28,7 +28,7 @@
 /usr/include/KF6/KNotifications/knotificationreplyaction.h
 /usr/include/KF6/KNotifications/knotificationpermission.h
 /usr/include/KF6/KNotifications/KNotificationReplyAction
-/lib/libKF6Notifications.so.6.32.0
+/lib/libKF6Notifications.so.6.33.0
 /lib/libKF6Notifications.so.6
 /lib/libKF6Notifications.so
 /lib/qml/org/kde/notification/libknotificationqmlplugin.so

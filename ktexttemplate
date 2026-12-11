@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6TextTemplate
 /usr/lib/cmake/KF6TextTemplate/KF6TextTemplateMacros.cmake
@@ -6,13 +6,14 @@
 /usr/lib/cmake/KF6TextTemplate/KF6TextTemplateConfigVersion.cmake
 /usr/lib/cmake/KF6TextTemplate/KF6TextTemplateTargets-release.cmake
 /usr/lib/cmake/KF6TextTemplate/KF6TextTemplateTargets.cmake
-/usr/lib/libKF6TextTemplate.so.6.32.0
+/usr/lib/libKF6TextTemplate.so.6
 /usr/lib/plugins/kf6/ktexttemplate
 /usr/lib/plugins/kf6/ktexttemplate/ktexttemplate_defaulttags.so
 /usr/lib/plugins/kf6/ktexttemplate/ktexttemplate_defaultfilters.so
 /usr/lib/plugins/kf6/ktexttemplate/ktexttemplate_scriptabletags.so
 /usr/lib/plugins/kf6/ktexttemplate/ktexttemplate_loadertags.so
 /usr/lib/plugins/kf6/ktexttemplate/ktexttemplate_i18ntags.so
+/usr/lib/libKF6TextTemplate.so.6.33.0
 /usr/share/qlogging-categories6
 /usr/share/qlogging-categories6/ktexttemplate.categories
 /usr/include/KF6/KTextTemplate
@@ -67,7 +68,7 @@
 /usr/include/KF6/KTextTemplate/KTextTemplate/Parser
 /usr/include/KF6/KTextTemplate/KTextTemplate/TemplateLoader
 /usr/include/KF6/KTextTemplate/KTextTemplate/AbstractLocalizer
-/lib/libKF6TextTemplate.so.6.32.0
+/lib/libKF6TextTemplate.so.6.33.0
 /lib/libKF6TextTemplate.so.6
 /lib/libKF6TextTemplate.so
 /lib/plugins/kf6/ktexttemplate/ktexttemplate_loadertags.so

@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6JobWidgets
 /usr/lib/cmake/KF6JobWidgets/KF6JobWidgetsConfig.cmake
@@ -6,7 +6,7 @@
 /usr/lib/cmake/KF6JobWidgets/KF6JobWidgetsConfigVersion.cmake
 /usr/lib/cmake/KF6JobWidgets/KF6JobWidgetsTargets.cmake
 /usr/lib/libKF6JobWidgets.so.6
-/usr/lib/libKF6JobWidgets.so.6.32.0
+/usr/lib/libKF6JobWidgets.so.6.33.0
 /usr/share/locale/ms/LC_MESSAGES
 /usr/share/locale/ms/LC_MESSAGES/kjobwidgets6_qt.qm
 /usr/share/locale/en/LC_MESSAGES
@@ -239,7 +239,7 @@
 /usr/include/KF6/KJobWidgets/KNotificationJobUiDelegate
 /usr/include/KF6/KJobWidgets/KWidgetJobTracker
 /usr/include/KF6/KJobWidgets/kdialogjobuidelegate.h
-/lib/libKF6JobWidgets.so.6.32.0
+/lib/libKF6JobWidgets.so.6.33.0
 /lib/libKF6JobWidgets.so.6
 /lib/libKF6JobWidgets.so
 /lib/cmake/KF6JobWidgets/KF6JobWidgetsConfig.cmake

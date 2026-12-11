@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6ThreadWeaver
 /usr/lib/cmake/KF6ThreadWeaver/KF6ThreadWeaverConfig.cmake
@@ -6,7 +6,7 @@
 /usr/lib/cmake/KF6ThreadWeaver/KF6ThreadWeaverConfigVersion.cmake
 /usr/lib/cmake/KF6ThreadWeaver/KF6ThreadWeaverTargets-release.cmake
 /usr/lib/libKF6ThreadWeaver.so.6
-/usr/lib/libKF6ThreadWeaver.so.6.32.0
+/usr/lib/libKF6ThreadWeaver.so.6.33.0
 /usr/include/KF6/ThreadWeaver
 /usr/include/KF6/ThreadWeaver/threadweaver_version.h
 /usr/include/KF6/ThreadWeaver/threadweaver
@@ -78,7 +78,7 @@
 /usr/include/KF6/ThreadWeaver/ThreadWeaver/WorkingHardState
 /usr/include/KF6/ThreadWeaver/ThreadWeaver/ResourceRestrictionPolicy
 /usr/include/KF6/ThreadWeaver/ThreadWeaver/Dependency
-/lib/libKF6ThreadWeaver.so.6.32.0
+/lib/libKF6ThreadWeaver.so.6.33.0
 /lib/libKF6ThreadWeaver.so.6
 /lib/libKF6ThreadWeaver.so
 /lib/cmake/KF6ThreadWeaver/KF6ThreadWeaverConfig.cmake

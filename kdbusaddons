@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6DBusAddons
 /usr/lib/cmake/KF6DBusAddons/KF6dbus.service.in
@@ -8,7 +8,7 @@
 /usr/lib/cmake/KF6DBusAddons/KF6DBusAddonsMacros.cmake
 /usr/lib/cmake/KF6DBusAddons/KF6DBusAddonsTargets.cmake
 /usr/lib/libKF6DBusAddons.so.6
-/usr/lib/libKF6DBusAddons.so.6.32.0
+/usr/lib/libKF6DBusAddons.so.6.33.0
 /usr/share/locale/nn/LC_MESSAGES
 /usr/share/locale/nn/LC_MESSAGES/kdbusaddons6_qt.qm
 /usr/share/locale/ja/LC_MESSAGES
@@ -144,7 +144,7 @@
 /usr/bin
 /usr/bin/kquitapp6
 /bin/kquitapp6
-/lib/libKF6DBusAddons.so.6.32.0
+/lib/libKF6DBusAddons.so.6.33.0
 /lib/libKF6DBusAddons.so.6
 /lib/libKF6DBusAddons.so
 /lib/cmake/KF6DBusAddons/KF6DBusAddonsConfig.cmake

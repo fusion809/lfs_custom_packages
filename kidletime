@@ -1,16 +1,16 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6IdleTime
 /usr/lib/cmake/KF6IdleTime/KF6IdleTimeTargets.cmake
 /usr/lib/cmake/KF6IdleTime/KF6IdleTimeConfig.cmake
 /usr/lib/cmake/KF6IdleTime/KF6IdleTimeConfigVersion.cmake
 /usr/lib/cmake/KF6IdleTime/KF6IdleTimeTargets-release.cmake
+/usr/lib/libKF6IdleTime.so.6.33.0
 /usr/lib/plugins/kf6/org.kde.kidletime.platforms
 /usr/lib/plugins/kf6/org.kde.kidletime.platforms/KF6IdleTimeWaylandPlugin.so
 /usr/lib/plugins/kf6/org.kde.kidletime.platforms/KF6IdleTimeXcbPlugin1.so
 /usr/lib/plugins/kf6/org.kde.kidletime.platforms/KF6IdleTimeXcbPlugin0.so
 /usr/lib/libKF6IdleTime.so.6
-/usr/lib/libKF6IdleTime.so.6.32.0
 /usr/share/qlogging-categories6
 /usr/share/qlogging-categories6/kidletime.categories
 /usr/share/qlogging-categories6/kidletime.renamecategories
@@ -24,7 +24,7 @@
 /lib/plugins/kf6/org.kde.kidletime.platforms/KF6IdleTimeXcbPlugin1.so
 /lib/plugins/kf6/org.kde.kidletime.platforms/KF6IdleTimeXcbPlugin0.so
 /lib/plugins/kf6/org.kde.kidletime.platforms/KF6IdleTimeWaylandPlugin.so
-/lib/libKF6IdleTime.so.6.32.0
+/lib/libKF6IdleTime.so.6.33.0
 /lib/libKF6IdleTime.so.6
 /lib/libKF6IdleTime.so
 /lib/cmake/KF6IdleTime/KF6IdleTimeConfig.cmake

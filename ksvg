@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6Svg
 /usr/lib/cmake/KF6Svg/KF6SvgConfigVersion.cmake
@@ -10,7 +10,8 @@
 /usr/lib/qml/org/kde/ksvg/corebindingsplugin.qmltypes
 /usr/lib/qml/org/kde/ksvg/qmldir
 /usr/lib/qml/org/kde/ksvg/kde-qmlmodule.version
-/usr/lib/libKF6Svg.so.6.32.0
+/usr/lib/libKF6Svg.so.6
+/usr/lib/libKF6Svg.so.6.33.0
 /usr/share/qlogging-categories6
 /usr/share/qlogging-categories6/ksvg.categories
 /usr/include/KF6/KSvg
@@ -24,7 +25,7 @@
 /usr/include/KF6/KSvg/KSvg/ImageSet
 /usr/include/KF6/KSvg/KSvg/FrameSvg
 /usr/include/KF6/KSvg/KSvg/Svg
-/lib/libKF6Svg.so.6.32.0
+/lib/libKF6Svg.so.6.33.0
 /lib/libKF6Svg.so.6
 /lib/libKF6Svg.so
 /lib/qml/org/kde/ksvg/libcorebindingsplugin.so

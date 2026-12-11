@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6Config
 /usr/lib/cmake/KF6Config/KF6ConfigTargets.cmake
@@ -14,11 +14,11 @@
 /usr/lib/qml/org/kde/config/libKF6ConfigQmlplugin.so
 /usr/lib/qml/org/kde/config/qmldir
 /usr/lib/qml/org/kde/config/kde-qmlmodule.version
-/usr/lib/libKF6ConfigCore.so.6.32.0
-/usr/lib/libKF6ConfigQml.so.6.32.0
+/usr/lib/libKF6ConfigCore.so.6.33.0
+/usr/lib/libKF6ConfigGui.so.6.33.0
 /usr/lib/libKF6ConfigQml.so.6
 /usr/lib/libKF6ConfigGui.so.6
-/usr/lib/libKF6ConfigGui.so.6.32.0
+/usr/lib/libKF6ConfigQml.so.6.33.0
 /usr/share/locale/ms/LC_MESSAGES
 /usr/share/locale/ms/LC_MESSAGES/kconfig6_qt.qm
 /usr/share/locale/nn/LC_MESSAGES
@@ -274,13 +274,13 @@
 /usr/bin
 /usr/bin/kwriteconfig6
 /usr/bin/kreadconfig6
-/lib/libKF6ConfigCore.so.6.32.0
+/lib/libKF6ConfigCore.so.6.33.0
 /lib/libKF6ConfigCore.so.6
 /lib/libKF6ConfigCore.so
-/lib/libKF6ConfigGui.so.6.32.0
+/lib/libKF6ConfigGui.so.6.33.0
 /lib/libKF6ConfigGui.so.6
 /lib/libKF6ConfigGui.so
-/lib/libKF6ConfigQml.so.6.32.0
+/lib/libKF6ConfigQml.so.6.33.0
 /lib/libKF6ConfigQml.so.6
 /lib/libKF6ConfigQml.so
 /lib/qml/org/kde/config/libKF6ConfigQmlplugin.so

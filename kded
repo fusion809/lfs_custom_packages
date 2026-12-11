@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib/cmake/KF6KDED
 /usr/lib/cmake/KF6KDED/KF6KDEDConfig.cmake
 /usr/lib/cmake/KF6KDED/KF6KDEDConfigVersion.cmake
@@ -25,6 +25,8 @@
 /usr/share/man/de/man8/kded6.8
 /usr/share/man/sl/man8
 /usr/share/man/sl/man8/kded6.8
+/usr/share/man/ar/man8
+/usr/share/man/ar/man8/kded6.8
 /usr/share/man/ca@valencia/man8
 /usr/share/man/ca@valencia/man8/kded6.8
 /usr/share/man/man8

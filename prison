@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6Prison
 /usr/lib/cmake/KF6Prison/KF6PrisonConfigVersion.cmake
@@ -10,6 +10,8 @@
 /usr/lib/cmake/KF6PrisonScanner/KF6PrisonScannerConfig.cmake
 /usr/lib/cmake/KF6PrisonScanner/KF6PrisonScannerConfigVersion.cmake
 /usr/lib/cmake/KF6PrisonScanner/KF6PrisonScannerTargets.cmake
+/usr/lib/libKF6Prison.so.6.33.0
+/usr/lib/libKF6PrisonScanner.so.6.33.0
 /usr/lib/qml/org/kde/prison
 /usr/lib/qml/org/kde/prison/scanner
 /usr/lib/qml/org/kde/prison/scanner/libprisonscannerquickplugin.so
@@ -20,8 +22,8 @@
 /usr/lib/qml/org/kde/prison/libprisonquickplugin.so
 /usr/lib/qml/org/kde/prison/qmldir
 /usr/lib/qml/org/kde/prison/kde-qmlmodule.version
-/usr/lib/libKF6Prison.so.6.32.0
-/usr/lib/libKF6PrisonScanner.so.6.32.0
+/usr/lib/libKF6PrisonScanner.so.6
+/usr/lib/libKF6Prison.so.6
 /usr/share/qlogging-categories6
 /usr/share/qlogging-categories6/prison.renamecategories
 /usr/share/qlogging-categories6/prison.categories
@@ -45,14 +47,14 @@
 /usr/include/KF6/PrisonScanner/Prison/format.h
 /usr/include/KF6/PrisonScanner/Prison/ImageScanner
 /usr/include/KF6/PrisonScanner/Prison/videoscanner.h
-/lib/libKF6Prison.so.6.32.0
+/lib/libKF6Prison.so.6.33.0
 /lib/libKF6Prison.so.6
 /lib/libKF6Prison.so
 /lib/qml/org/kde/prison/libprisonquickplugin.so
 /lib/qml/org/kde/prison/qmldir
 /lib/qml/org/kde/prison/prisonquickplugin.qmltypes
 /lib/qml/org/kde/prison/kde-qmlmodule.version
-/lib/libKF6PrisonScanner.so.6.32.0
+/lib/libKF6PrisonScanner.so.6.33.0
 /lib/libKF6PrisonScanner.so.6
 /lib/libKF6PrisonScanner.so
 /lib/qml/org/kde/prison/scanner/libprisonscannerquickplugin.so

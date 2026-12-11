@@ -1,11 +1,11 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6Crash
 /usr/lib/cmake/KF6Crash/KF6CrashTargets-release.cmake
 /usr/lib/cmake/KF6Crash/KF6CrashConfigVersion.cmake
 /usr/lib/cmake/KF6Crash/KF6CrashTargets.cmake
 /usr/lib/cmake/KF6Crash/KF6CrashConfig.cmake
-/usr/lib/libKF6Crash.so.6.32.0
+/usr/lib/libKF6Crash.so.6.33.0
 /usr/lib/libKF6Crash.so.6
 /usr/share/qlogging-categories6
 /usr/share/qlogging-categories6/kcrash.categories
@@ -15,7 +15,7 @@
 /usr/include/KF6/KCrash/KCrash
 /usr/include/KF6/KCrash/kcrash_version.h
 /usr/include/KF6/KCrash/kcrash.h
-/lib/libKF6Crash.so.6.32.0
+/lib/libKF6Crash.so.6.33.0
 /lib/libKF6Crash.so.6
 /lib/libKF6Crash.so
 /lib/cmake/KF6Crash/KF6CrashConfig.cmake

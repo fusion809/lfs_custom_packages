@@ -1,6 +1,5 @@
-6.32.0
+6.33.0
 /usr/lib
-/usr/lib/libKF6GuiAddons.so.6.32.0
 /usr/lib/cmake/KF6GuiAddons
 /usr/lib/cmake/KF6GuiAddons/KF6GuiAddonsTargets-release.cmake
 /usr/lib/cmake/KF6GuiAddons/KF6GuiAddonsConfig.cmake
@@ -11,6 +10,7 @@
 /usr/lib/qml/org/kde/guiaddons/kguiaddonsqml.qmltypes
 /usr/lib/qml/org/kde/guiaddons/qmldir
 /usr/lib/qml/org/kde/guiaddons/kde-qmlmodule.version
+/usr/lib/libKF6GuiAddons.so.6.33.0
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/KF6GuiAddons.pc
 /usr/lib/libKF6GuiAddons.so.6
@@ -64,7 +64,7 @@
 /usr/include/KF6/KGuiAddons/kjobwindows.h
 /usr/bin
 /usr/bin/kde-geo-uri-handler
-/lib/libKF6GuiAddons.so.6.32.0
+/lib/libKF6GuiAddons.so.6.33.0
 /lib/libKF6GuiAddons.so.6
 /lib/libKF6GuiAddons.so
 /bin/kde-geo-uri-handler

@@ -1,11 +1,11 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6Plotting
 /usr/lib/cmake/KF6Plotting/KF6PlottingConfigVersion.cmake
 /usr/lib/cmake/KF6Plotting/KF6PlottingConfig.cmake
 /usr/lib/cmake/KF6Plotting/KF6PlottingTargets.cmake
 /usr/lib/cmake/KF6Plotting/KF6PlottingTargets-release.cmake
-/usr/lib/libKF6Plotting.so.6.32.0
+/usr/lib/libKF6Plotting.so.6.33.0
 /usr/lib/libKF6Plotting.so.6
 /usr/lib/plugins/designer
 /usr/lib/plugins/designer/kplotting6widgets.so
@@ -20,7 +20,7 @@
 /usr/include/KF6/KPlotting/kplotobject.h
 /usr/include/KF6/KPlotting/KPlotWidget
 /usr/include/KF6/KPlotting/kplotaxis.h
-/lib/libKF6Plotting.so.6.32.0
+/lib/libKF6Plotting.so.6.33.0
 /lib/libKF6Plotting.so.6
 /lib/libKF6Plotting.so
 /lib/plugins/designer/kplotting6widgets.so

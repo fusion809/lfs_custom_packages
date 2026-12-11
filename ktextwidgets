@@ -1,11 +1,11 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6TextWidgets
 /usr/lib/cmake/KF6TextWidgets/KF6TextWidgetsTargets-release.cmake
 /usr/lib/cmake/KF6TextWidgets/KF6TextWidgetsConfigVersion.cmake
 /usr/lib/cmake/KF6TextWidgets/KF6TextWidgetsConfig.cmake
 /usr/lib/cmake/KF6TextWidgets/KF6TextWidgetsTargets.cmake
-/usr/lib/libKF6TextWidgets.so.6.32.0
+/usr/lib/libKF6TextWidgets.so.6.33.0
 /usr/lib/libKF6TextWidgets.so.6
 /usr/lib/plugins/designer
 /usr/lib/plugins/designer/ktextwidgets6widgets.so
@@ -335,7 +335,7 @@
 /usr/include/KF6/KTextWidgets/ktextedit.h
 /usr/include/KF6/KTextWidgets/ktextwidgets_export.h
 /usr/include/KF6/KTextWidgets/kreplacedialog.h
-/lib/libKF6TextWidgets.so.6.32.0
+/lib/libKF6TextWidgets.so.6.33.0
 /lib/libKF6TextWidgets.so.6
 /lib/libKF6TextWidgets.so
 /lib/plugins/designer/ktextwidgets6widgets.so

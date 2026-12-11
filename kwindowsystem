@@ -1,11 +1,11 @@
-6.32.0
+6.33.0
 /usr/lib
+/usr/lib/libKF6WindowSystem.so.6.33.0
 /usr/lib/cmake/KF6WindowSystem
 /usr/lib/cmake/KF6WindowSystem/KF6WindowSystemTargets-release.cmake
 /usr/lib/cmake/KF6WindowSystem/KF6WindowSystemConfig.cmake
 /usr/lib/cmake/KF6WindowSystem/KF6WindowSystemTargets.cmake
 /usr/lib/cmake/KF6WindowSystem/KF6WindowSystemConfigVersion.cmake
-/usr/lib/libKF6WindowSystem.so.6.32.0
 /usr/lib/qml/org/kde/kwindowsystem
 /usr/lib/qml/org/kde/kwindowsystem/libKWindowSystem.so
 /usr/lib/qml/org/kde/kwindowsystem/KWindowSystem.qmltypes
@@ -264,7 +264,7 @@
 /usr/include/KF6/KWindowSystem/kkeyserver.h
 /usr/include/KF6/KWindowSystem/kselectionowner.h
 /usr/include/KF6/KWindowSystem/kwindowinfo.h
-/lib/libKF6WindowSystem.so.6.32.0
+/lib/libKF6WindowSystem.so.6.33.0
 /lib/libKF6WindowSystem.so.6
 /lib/libKF6WindowSystem.so
 /lib/plugins/kf6/kwindowsystem/KF6WindowSystemX11Plugin.so

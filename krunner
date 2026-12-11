@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6Runner
 /usr/lib/cmake/KF6Runner/KF6RunnerConfig.cmake
@@ -6,10 +6,12 @@
 /usr/lib/cmake/KF6Runner/KF6RunnerTargets-release.cmake
 /usr/lib/cmake/KF6Runner/KF6RunnerTargets.cmake
 /usr/lib/cmake/KF6Runner/KF6RunnerConfigVersion.cmake
-/usr/lib/libKF6Runner.so.6.32.0
+/usr/lib/libKF6Runner.so.6.33.0
+/usr/lib/libKF6Runner.so.6
 /usr/share/kdevappwizard/templates
 /usr/share/kdevappwizard/templates/runner6.tar.bz2
 /usr/share/kdevappwizard/templates/runner6python.tar.bz2
+/usr/share/dbus-1/interfaces
 /usr/share/dbus-1/interfaces/kf6_org.kde.krunner1.xml
 /usr/share/qlogging-categories6
 /usr/share/qlogging-categories6/krunner.categories
@@ -37,7 +39,7 @@
 /usr/include/KF6/KRunner/KRunner/Action
 /usr/include/KF6/KRunner/KRunner/ResultsModel
 /usr/include/KF6/KRunner/krunner_version.h
-/lib/libKF6Runner.so.6.32.0
+/lib/libKF6Runner.so.6.33.0
 /lib/libKF6Runner.so.6
 /lib/libKF6Runner.so
 /lib/cmake/KF6Runner/KF6RunnerConfig.cmake

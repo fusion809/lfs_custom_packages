@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/libKF6Package.so.6
 /usr/lib/cmake/KF6Package
@@ -9,7 +9,7 @@
 /usr/lib/cmake/KF6Package/KF6PackageMacros.cmake
 /usr/lib/cmake/KF6Package/KF6PackageToolsTargets-release.cmake
 /usr/lib/cmake/KF6Package/KF6PackageConfig.cmake
-/usr/lib/libKF6Package.so.6.32.0
+/usr/lib/libKF6Package.so.6.33.0
 /usr/share/locale
 /usr/share/locale/nn
 /usr/share/locale/nn/LC_MESSAGES
@@ -208,6 +208,8 @@
 /usr/share/man/de/man1/kpackagetool6.1
 /usr/share/man/sl/man1
 /usr/share/man/sl/man1/kpackagetool6.1
+/usr/share/man/ar/man1
+/usr/share/man/ar/man1/kpackagetool6.1
 /usr/share/man/man1
 /usr/share/man/man1/kpackagetool6.1
 /usr/share/man/ca@valencia/man1
@@ -237,7 +239,7 @@
 /usr/include/KF6/KPackage/KPackage/PackageJob
 /usr/bin
 /usr/bin/kpackagetool6
-/lib/libKF6Package.so.6.32.0
+/lib/libKF6Package.so.6.33.0
 /lib/libKF6Package.so.6
 /lib/libKF6Package.so
 /bin/kpackagetool6

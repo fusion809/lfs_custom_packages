@@ -1,12 +1,12 @@
-6.32.0
+6.33.0
 /usr/lib
+/usr/lib/libKF6Codecs.so.6.33.0
 /usr/lib/cmake/KF6Codecs
 /usr/lib/cmake/KF6Codecs/KF6CodecsTargets-release.cmake
 /usr/lib/cmake/KF6Codecs/KF6CodecsConfig.cmake
 /usr/lib/cmake/KF6Codecs/KF6CodecsTargets.cmake
 /usr/lib/cmake/KF6Codecs/KF6CodecsConfigVersion.cmake
 /usr/lib/libKF6Codecs.so.6
-/usr/lib/libKF6Codecs.so.6.32.0
 /usr/share/locale/ms/LC_MESSAGES
 /usr/share/locale/ms/LC_MESSAGES/kcodecs6_qt.qm
 /usr/share/locale/crh/LC_MESSAGES
@@ -225,7 +225,7 @@
 /usr/include/KF6/KCodecs/kcodecs_export.h
 /usr/include/KF6/KCodecs/kemailaddress.h
 /usr/include/KF6/KCodecs/KCharsets
-/lib/libKF6Codecs.so.6.32.0
+/lib/libKF6Codecs.so.6.33.0
 /lib/libKF6Codecs.so.6
 /lib/libKF6Codecs.so
 /lib/cmake/KF6Codecs/KF6CodecsConfig.cmake

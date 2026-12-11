@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/libKF6WidgetsAddons.so.6
 /usr/lib/cmake/KF6WidgetsAddons
@@ -6,7 +6,7 @@
 /usr/lib/cmake/KF6WidgetsAddons/KF6WidgetsAddonsTargets-release.cmake
 /usr/lib/cmake/KF6WidgetsAddons/KF6WidgetsAddonsConfigVersion.cmake
 /usr/lib/cmake/KF6WidgetsAddons/KF6WidgetsAddonsConfig.cmake
-/usr/lib/libKF6WidgetsAddons.so.6.32.0
+/usr/lib/libKF6WidgetsAddons.so.6.33.0
 /usr/lib/plugins/designer
 /usr/lib/plugins/designer/kwidgetsaddons6widgets.so
 /usr/share/locale/ms/LC_MESSAGES
@@ -385,7 +385,7 @@
 /usr/include/KF6/KWidgetsAddons/KCursor
 /usr/include/KF6/KWidgetsAddons/KDateTimeEdit
 /usr/include/KF6/KWidgetsAddons/kfontchooser.h
-/lib/libKF6WidgetsAddons.so.6.32.0
+/lib/libKF6WidgetsAddons.so.6.33.0
 /lib/libKF6WidgetsAddons.so.6
 /lib/libKF6WidgetsAddons.so
 /lib/plugins/designer/kwidgetsaddons6widgets.so

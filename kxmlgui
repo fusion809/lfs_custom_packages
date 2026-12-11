@@ -1,11 +1,11 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6XmlGui
 /usr/lib/cmake/KF6XmlGui/KF6XmlGuiConfigVersion.cmake
 /usr/lib/cmake/KF6XmlGui/KF6XmlGuiTargets.cmake
 /usr/lib/cmake/KF6XmlGui/KF6XmlGuiConfig.cmake
 /usr/lib/cmake/KF6XmlGui/KF6XmlGuiTargets-release.cmake
-/usr/lib/libKF6XmlGui.so.6.32.0
+/usr/lib/libKF6XmlGui.so.6.33.0
 /usr/lib/libKF6XmlGui.so.6
 /usr/lib/plugins/designer
 /usr/lib/plugins/designer/kxmlgui6widgets.so
@@ -389,7 +389,7 @@
 /usr/include/KF6/KXmlGui/KToggleToolBarAction
 /usr/include/KF6/KXmlGui/kxmlgui_version.h
 /usr/include/KF6/KXmlGui/KKeySequenceWidget
-/lib/libKF6XmlGui.so.6.32.0
+/lib/libKF6XmlGui.so.6.33.0
 /lib/libKF6XmlGui.so.6
 /lib/libKF6XmlGui.so
 /lib/plugins/designer/kxmlgui6widgets.so

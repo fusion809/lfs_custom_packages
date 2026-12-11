@@ -1,5 +1,6 @@
-6.32.0
+6.33.0
 /usr/lib
+/usr/lib/libKF6SonnetUi.so.6.33.0
 /usr/lib/cmake/KF6Sonnet
 /usr/lib/cmake/KF6Sonnet/KF6SonnetConfigVersion.cmake
 /usr/lib/cmake/KF6Sonnet/KF6SonnetTargets-release.cmake
@@ -10,14 +11,13 @@
 /usr/lib/qml/org/kde/sonnet/libsonnetquickplugin.so
 /usr/lib/qml/org/kde/sonnet/qmldir
 /usr/lib/qml/org/kde/sonnet/kde-qmlmodule.version
-/usr/lib/libKF6SonnetUi.so.6.32.0
-/usr/lib/libKF6SonnetCore.so.6.32.0
 /usr/lib/plugins/kf6/sonnet
 /usr/lib/plugins/kf6/sonnet/sonnet_aspell.so
 /usr/lib/plugins/designer
 /usr/lib/plugins/designer/sonnet6widgets.so
 /usr/lib/libKF6SonnetUi.so.6
 /usr/lib/libKF6SonnetCore.so.6
+/usr/lib/libKF6SonnetCore.so.6.33.0
 /usr/share/locale/ms/LC_MESSAGES
 /usr/share/locale/ms/LC_MESSAGES/sonnet6_qt.qm
 /usr/share/locale/crh/LC_MESSAGES
@@ -258,11 +258,11 @@
 /usr/bin
 /usr/bin/parsetrigrams6
 /bin/parsetrigrams6
-/lib/libKF6SonnetCore.so.6.32.0
+/lib/libKF6SonnetCore.so.6.33.0
 /lib/libKF6SonnetCore.so.6
 /lib/libKF6SonnetCore.so
 /lib/plugins/kf6/sonnet/sonnet_aspell.so
-/lib/libKF6SonnetUi.so.6.32.0
+/lib/libKF6SonnetUi.so.6.33.0
 /lib/libKF6SonnetUi.so.6
 /lib/libKF6SonnetUi.so
 /lib/plugins/designer/sonnet6widgets.so

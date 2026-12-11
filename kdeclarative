@@ -1,10 +1,11 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6Declarative
 /usr/lib/cmake/KF6Declarative/KF6DeclarativeTargets-release.cmake
 /usr/lib/cmake/KF6Declarative/KF6DeclarativeConfigVersion.cmake
 /usr/lib/cmake/KF6Declarative/KF6DeclarativeTargets.cmake
 /usr/lib/cmake/KF6Declarative/KF6DeclarativeConfig.cmake
+/usr/lib/libkquickcontrolsprivate.so.6.33.0
 /usr/lib/qml/org/kde/kquickcontrolsaddons
 /usr/lib/qml/org/kde/kquickcontrolsaddons/libkquickcontrolsaddonsplugin.so
 /usr/lib/qml/org/kde/kquickcontrolsaddons/qmldir
@@ -35,8 +36,7 @@
 /usr/lib/qml/org/kde/draganddrop/kde-qmlmodule.version
 /usr/lib/qml/org/kde/draganddrop/draganddropplugin.qmltypes
 /usr/lib/libkquickcontrolsprivate.so.0
-/usr/lib/libKF6CalendarEvents.so.6.32.0
-/usr/lib/libkquickcontrolsprivate.so.6.32.0
+/usr/lib/libKF6CalendarEvents.so.6.33.0
 /usr/lib/libKF6CalendarEvents.so.6
 /usr/share/locale
 /usr/share/locale/ms
@@ -370,7 +370,7 @@
 /lib/qml/org/kde/private/kquickcontrols/qmldir
 /lib/qml/org/kde/private/kquickcontrols/kquickcontrolsprivate.qmltypes
 /lib/qml/org/kde/private/kquickcontrols/kde-qmlmodule.version
-/lib/libkquickcontrolsprivate.so.6.32.0
+/lib/libkquickcontrolsprivate.so.6.33.0
 /lib/libkquickcontrolsprivate.so.0
 /lib/qml/org/kde/kquickcontrols/libkquickcontrols.so
 /lib/qml/org/kde/kquickcontrols/qmldir
@@ -378,7 +378,7 @@
 /lib/qml/org/kde/kquickcontrols/ColorButton.qml
 /lib/qml/org/kde/kquickcontrols/KeySequenceItem.qml
 /lib/qml/org/kde/kquickcontrols/kde-qmlmodule.version
-/lib/libKF6CalendarEvents.so.6.32.0
+/lib/libKF6CalendarEvents.so.6.33.0
 /lib/libKF6CalendarEvents.so.6
 /lib/libKF6CalendarEvents.so
 /lib/cmake/KF6Declarative/KF6DeclarativeConfig.cmake

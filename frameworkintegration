@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/libKF6Style.so.6
 /usr/lib/cmake/KF6FrameworkIntegration
@@ -6,9 +6,9 @@
 /usr/lib/cmake/KF6FrameworkIntegration/KF6FrameworkIntegrationConfigVersion.cmake
 /usr/lib/cmake/KF6FrameworkIntegration/KF6FrameworkIntegrationTargets-release.cmake
 /usr/lib/cmake/KF6FrameworkIntegration/KF6FrameworkIntegrationTargets.cmake
-/usr/lib/libKF6Style.so.6.32.0
 /usr/lib/plugins/kf6
 /usr/lib/plugins/kf6/FrameworkIntegrationPlugin.so
+/usr/lib/libKF6Style.so.6.33.0
 /usr/share/knotifications6
 /usr/share/knotifications6/plasma_workspace.notifyrc
 /usr/libexec/kf6/kpackagehandlers
@@ -20,7 +20,7 @@
 /usr/include/KF6/KStyle/kstyle.h
 /usr/include/KF6/KStyle/KStyle
 /lib/plugins/kf6/FrameworkIntegrationPlugin.so
-/lib/libKF6Style.so.6.32.0
+/lib/libKF6Style.so.6.33.0
 /lib/libKF6Style.so.6
 /lib/libKF6Style.so
 /lib/cmake/KF6FrameworkIntegration/KF6FrameworkIntegrationConfig.cmake

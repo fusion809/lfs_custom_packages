@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6Completion
 /usr/lib/cmake/KF6Completion/KF6CompletionConfig.cmake
@@ -6,9 +6,9 @@
 /usr/lib/cmake/KF6Completion/KF6CompletionTargets.cmake
 /usr/lib/cmake/KF6Completion/KF6CompletionConfigVersion.cmake
 /usr/lib/libKF6Completion.so.6
-/usr/lib/libKF6Completion.so.6.32.0
 /usr/lib/plugins/designer
 /usr/lib/plugins/designer/kcompletion6widgets.so
+/usr/lib/libKF6Completion.so.6.33.0
 /usr/share/locale/ms/LC_MESSAGES
 /usr/share/locale/ms/LC_MESSAGES/kcompletion6_qt.qm
 /usr/share/locale/crh/LC_MESSAGES
@@ -236,7 +236,7 @@
 /usr/include/KF6/KCompletion/KCompletionBox
 /usr/include/KF6/KCompletion/KSortableList
 /usr/include/KF6/KCompletion/kcompletion_version.h
-/lib/libKF6Completion.so.6.32.0
+/lib/libKF6Completion.so.6.33.0
 /lib/libKF6Completion.so.6
 /lib/libKF6Completion.so
 /lib/plugins/designer/kcompletion6widgets.so

@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6BluezQt
 /usr/lib/cmake/KF6BluezQt/KF6BluezQtTargets.cmake
@@ -12,7 +12,7 @@
 /usr/lib/qml/org/kde/bluezqt/libbluezqtextensionplugin.so
 /usr/lib/qml/org/kde/bluezqt/qmldir
 /usr/lib/qml/org/kde/bluezqt/kde-qmlmodule.version
-/usr/lib/libKF6BluezQt.so.6.32.0
+/usr/lib/libKF6BluezQt.so.6.33.0
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/KF6BluezQt.pc
 /usr/share/qlogging-categories6
@@ -103,7 +103,7 @@
 /usr/include/KF6/BluezQt/BluezQt/InitObexManagerJob
 /usr/include/KF6/BluezQt/BluezQt/ObexSession
 /usr/include/KF6/BluezQt/BluezQt/Types
-/lib/libKF6BluezQt.so.6.32.0
+/lib/libKF6BluezQt.so.6.33.0
 /lib/libKF6BluezQt.so.6
 /lib/libKF6BluezQt.so
 /lib/qml/org/kde/bluezqt/libbluezqtextensionplugin.so

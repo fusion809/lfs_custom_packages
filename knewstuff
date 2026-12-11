@@ -1,5 +1,6 @@
-6.32.0
+6.33.0
 /usr/lib
+/usr/lib/libKF6NewStuffCore.so.6.33.0
 /usr/lib/cmake/KF6NewStuff
 /usr/lib/cmake/KF6NewStuff/KF6NewStuffTargets.cmake
 /usr/lib/cmake/KF6NewStuff/KF6NewStuffConfigVersion.cmake
@@ -10,7 +11,7 @@
 /usr/lib/cmake/KF6NewStuffCore/KF6NewStuffCoreTargets.cmake
 /usr/lib/cmake/KF6NewStuffCore/KF6NewStuffCoreConfig.cmake
 /usr/lib/cmake/KF6NewStuffCore/KF6NewStuffCoreConfigVersion.cmake
-/usr/lib/libKF6NewStuffWidgets.so.6.32.0
+/usr/lib/libKF6NewStuffWidgets.so.6.33.0
 /usr/lib/qml/org/kde/newstuff
 /usr/lib/qml/org/kde/newstuff/private
 /usr/lib/qml/org/kde/newstuff/private/newstuffqmlpluginprivate.qmltypes
@@ -43,7 +44,6 @@
 /usr/lib/qml/org/kde/newstuff/kde-qmlmodule.version
 /usr/lib/qml/org/kde/newstuff/Button.qml
 /usr/lib/libKF6NewStuffCore.so.6
-/usr/lib/libKF6NewStuffCore.so.6.32.0
 /usr/lib/plugins/designer
 /usr/lib/plugins/designer/knewstuff6widgets.so
 /usr/lib/libKF6NewStuffWidgets.so.6
@@ -409,7 +409,7 @@
 /usr/include/KF6/KNewStuffCore/KNSCore/provider.h
 /usr/bin
 /usr/bin/knewstuff-dialog6
-/lib/libKF6NewStuffCore.so.6.32.0
+/lib/libKF6NewStuffCore.so.6.33.0
 /lib/libKF6NewStuffCore.so.6
 /lib/libKF6NewStuffCore.so
 /lib/qml/org/kde/newstuff/private/libnewstuffqmlpluginprivate.so
@@ -441,7 +441,7 @@
 /lib/qml/org/kde/newstuff/private/entrygriddelegates/TileDelegate.qml
 /lib/qml/org/kde/newstuff/kde-qmlmodule.version
 /bin/knewstuff-dialog6
-/lib/libKF6NewStuffWidgets.so.6.32.0
+/lib/libKF6NewStuffWidgets.so.6.33.0
 /lib/libKF6NewStuffWidgets.so.6
 /lib/libKF6NewStuffWidgets.so
 /lib/plugins/designer/knewstuff6widgets.so

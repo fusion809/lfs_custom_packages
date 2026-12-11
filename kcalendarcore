@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6CalendarCore
 /usr/lib/cmake/KF6CalendarCore/FindLibIcal.cmake
@@ -6,12 +6,13 @@
 /usr/lib/cmake/KF6CalendarCore/KF6CalendarCoreConfig.cmake
 /usr/lib/cmake/KF6CalendarCore/KF6CalendarCoreTargets-release.cmake
 /usr/lib/cmake/KF6CalendarCore/KF6CalendarCoreConfigVersion.cmake
+/usr/lib/libKF6CalendarCore.so.6
 /usr/lib/qml/org/kde/calendarcore
 /usr/lib/qml/org/kde/calendarcore/libkcalendarcoreqml.so
 /usr/lib/qml/org/kde/calendarcore/qmldir
 /usr/lib/qml/org/kde/calendarcore/kcalendarcoreqml.qmltypes
 /usr/lib/qml/org/kde/calendarcore/kde-qmlmodule.version
-/usr/lib/libKF6CalendarCore.so.6.32.0
+/usr/lib/libKF6CalendarCore.so.6.33.0
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/KF6CalendarCore.pc
 /usr/share/locale/en/LC_MESSAGES
@@ -34,6 +35,8 @@
 /usr/share/locale/de/LC_MESSAGES/kcalendarcore6_qt.qm
 /usr/share/locale/sl/LC_MESSAGES
 /usr/share/locale/sl/LC_MESSAGES/kcalendarcore6_qt.qm
+/usr/share/locale/cs/LC_MESSAGES
+/usr/share/locale/cs/LC_MESSAGES/kcalendarcore6_qt.qm
 /usr/share/locale/ar/LC_MESSAGES
 /usr/share/locale/ar/LC_MESSAGES/kcalendarcore6_qt.qm
 /usr/share/locale/lt/LC_MESSAGES
@@ -144,7 +147,7 @@
 /usr/include/KF6/KCalendarCore/KCalendarCore/Person
 /usr/include/KF6/KCalendarCore/KCalendarCore/CalendarPluginLoader
 /usr/include/KF6/KCalendarCore/kcalendarcore_version.h
-/lib/libKF6CalendarCore.so.6.32.0
+/lib/libKF6CalendarCore.so.6.33.0
 /lib/libKF6CalendarCore.so.6
 /lib/libKF6CalendarCore.so
 /lib/qml/org/kde/calendarcore/libkcalendarcoreqml.so

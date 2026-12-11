@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/libKF6KCMUtilsQuick.so.6
 /usr/lib/cmake/KF6KCMUtils
@@ -11,7 +11,7 @@
 /usr/lib/cmake/KF6KCMUtils/KF6KCMUtilsTargets-release.cmake
 /usr/lib/cmake/KF6KCMUtils/KF6KCMUtilsTargets.cmake
 /usr/lib/cmake/KF6KCMUtils/KF6KCMUtilsToolingTargets.cmake
-/usr/lib/libKF6KCMUtils.so.6.32.0
+/usr/lib/libKF6KCMUtils.so.6.33.0
 /usr/lib/qml/org/kde/kcmutils
 /usr/lib/qml/org/kde/kcmutils/private
 /usr/lib/qml/org/kde/kcmutils/private/AboutPage.qml
@@ -38,8 +38,8 @@
 /usr/lib/qml/org/kde/kcmutils/kde-qmlmodule.version
 /usr/lib/qml/org/kde/kcmutils/GridView.qml
 /usr/lib/libKF6KCMUtils.so.6
-/usr/lib/libKF6KCMUtilsCore.so.6.32.0
-/usr/lib/libKF6KCMUtilsQuick.so.6.32.0
+/usr/lib/libKF6KCMUtilsCore.so.6.33.0
+/usr/lib/libKF6KCMUtilsQuick.so.6.33.0
 /usr/lib/libKF6KCMUtilsCore.so.6
 /usr/share/locale
 /usr/share/locale/ms
@@ -430,7 +430,7 @@
 /usr/include/KF6/KCMUtilsCore/kcmoduledata.h
 /usr/bin
 /usr/bin/kcmshell6
-/lib/libKF6KCMUtilsCore.so.6.32.0
+/lib/libKF6KCMUtilsCore.so.6.33.0
 /lib/libKF6KCMUtilsCore.so.6
 /lib/libKF6KCMUtilsCore.so
 /lib/qml/org/kde/kcmutils/libkcmutilsqmlplugin.so
@@ -456,10 +456,10 @@
 /lib/qml/org/kde/kcmutils/private/qmldir
 /lib/qml/org/kde/kcmutils/private/kcmutilsprivateqmlplugin.qmltypes
 /lib/qml/org/kde/kcmutils/private/kde-qmlmodule.version
-/lib/libKF6KCMUtilsQuick.so.6.32.0
+/lib/libKF6KCMUtilsQuick.so.6.33.0
 /lib/libKF6KCMUtilsQuick.so.6
 /lib/libKF6KCMUtilsQuick.so
-/lib/libKF6KCMUtils.so.6.32.0
+/lib/libKF6KCMUtils.so.6.33.0
 /lib/libKF6KCMUtils.so.6
 /lib/libKF6KCMUtils.so
 /bin/kcmshell6

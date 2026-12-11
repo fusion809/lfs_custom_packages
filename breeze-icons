@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6BreezeIcons
 /usr/lib/cmake/KF6BreezeIcons/KF6BreezeIconsTargets.cmake
@@ -6,7 +6,7 @@
 /usr/lib/cmake/KF6BreezeIcons/KF6BreezeIconsTargets-noconfig.cmake
 /usr/lib/cmake/KF6BreezeIcons/KF6BreezeIconsConfigVersion.cmake
 /usr/lib/libKF6BreezeIcons.so.6
-/usr/lib/libKF6BreezeIcons.so.6.32.0
+/usr/lib/libKF6BreezeIcons.so.6.33.0
 /usr/share/icons/breeze
 /usr/share/icons/breeze/emblems
 /usr/share/icons/breeze/emblems/16
@@ -349,6 +349,7 @@
 /usr/share/icons/breeze/actions/16/dialog-rows-and-columns.svg
 /usr/share/icons/breeze/actions/16/view-left-close.svg
 /usr/share/icons/breeze/actions/16/join.svg
+/usr/share/icons/breeze/actions/16/like.svg
 /usr/share/icons/breeze/actions/16/snap-page.svg
 /usr/share/icons/breeze/actions/16/go-next-use.svg
 /usr/share/icons/breeze/actions/16/document-share.svg
@@ -456,7 +457,6 @@
 /usr/share/icons/breeze/actions/16/edit-image-face-add.svg
 /usr/share/icons/breeze/actions/16/upload-media.svg
 /usr/share/icons/breeze/actions/16/mail-signed-part.svg
-/usr/share/icons/breeze/actions/16/city-symbolic.svg
 /usr/share/icons/breeze/actions/16/tab-detach.svg
 /usr/share/icons/breeze/actions/16/format-border-set-all.svg
 /usr/share/icons/breeze/actions/16/draw-polygon.svg
@@ -818,6 +818,7 @@
 /usr/share/icons/breeze/actions/16/view-web-browser-dom-tree.svg
 /usr/share/icons/breeze/actions/16/list-add-user.svg
 /usr/share/icons/breeze/actions/16/edit-table-cell-merge.svg
+/usr/share/icons/breeze/actions/16/like-liked.svg
 /usr/share/icons/breeze/actions/16/office-chart-bar-stacked.svg
 /usr/share/icons/breeze/actions/16/exception.svg
 /usr/share/icons/breeze/actions/16/edit-select.svg
@@ -969,6 +970,7 @@
 /usr/share/icons/breeze/actions/16/taxes-finances.svg
 /usr/share/icons/breeze/actions/16/category2parent.svg
 /usr/share/icons/breeze/actions/16/go-jump.svg
+/usr/share/icons/breeze/actions/16/like-liked-symbolic.svg
 /usr/share/icons/breeze/actions/16/im-invisible-user.svg
 /usr/share/icons/breeze/actions/16/application-menu.svg
 /usr/share/icons/breeze/actions/16/edit-clear-history.svg
@@ -989,6 +991,7 @@
 /usr/share/icons/breeze/actions/16/mail-mark-unread-new.svg
 /usr/share/icons/breeze/actions/16/view-financial-account-cash.svg
 /usr/share/icons/breeze/actions/16/upindicator.svg
+/usr/share/icons/breeze/actions/16/like-symbolic.svg
 /usr/share/icons/breeze/actions/16/paper-color.svg
 /usr/share/icons/breeze/actions/16/office-chart-line-percentage.svg
 /usr/share/icons/breeze/actions/16/zoom-out-y.svg
@@ -1075,7 +1078,6 @@
 /usr/share/icons/breeze/actions/16/draw-star.svg
 /usr/share/icons/breeze/actions/16/view-pages-overview.svg
 /usr/share/icons/breeze/actions/16/mask-alpha.svg
-/usr/share/icons/breeze/actions/16/country-state-symbolic.svg
 /usr/share/icons/breeze/actions/16/draw-rectangle-rounded.svg
 /usr/share/icons/breeze/actions/16/code-function.svg
 /usr/share/icons/breeze/actions/16/view-task-child.svg
@@ -1358,7 +1360,6 @@
 /usr/share/icons/breeze/actions/16/deep-history.svg
 /usr/share/icons/breeze/actions/16/align-horizontal-baseline.svg
 /usr/share/icons/breeze/actions/16/blur.svg
-/usr/share/icons/breeze/actions/16/country-symbolic.svg
 /usr/share/icons/breeze/actions/16/debug-execute-from-cursor.svg
 /usr/share/icons/breeze/actions/16/add-subtitle.svg
 /usr/share/icons/breeze/actions/16/flag.svg
@@ -1387,6 +1388,7 @@
 /usr/share/icons/breeze/actions/22/dialog-scripts.svg
 /usr/share/icons/breeze/actions/22/view-left-close.svg
 /usr/share/icons/breeze/actions/22/join.svg
+/usr/share/icons/breeze/actions/22/like.svg
 /usr/share/icons/breeze/actions/22/menu_new_sep.svg
 /usr/share/icons/breeze/actions/22/snap-page.svg
 /usr/share/icons/breeze/actions/22/labplot-xy-plot-two-axes-centered.svg
@@ -1524,7 +1526,6 @@
 /usr/share/icons/breeze/actions/22/edit-image-face-add.svg
 /usr/share/icons/breeze/actions/22/upload-media.svg
 /usr/share/icons/breeze/actions/22/mail-signed-part.svg
-/usr/share/icons/breeze/actions/22/city-symbolic.svg
 /usr/share/icons/breeze/actions/22/tab-detach.svg
 /usr/share/icons/breeze/actions/22/format-border-set-all.svg
 /usr/share/icons/breeze/actions/22/draw-polygon.svg
@@ -1941,6 +1942,7 @@
 /usr/share/icons/breeze/actions/22/view-web-browser-dom-tree.svg
 /usr/share/icons/breeze/actions/22/list-add-user.svg
 /usr/share/icons/breeze/actions/22/edit-table-cell-merge.svg
+/usr/share/icons/breeze/actions/22/like-liked.svg
 /usr/share/icons/breeze/actions/22/office-chart-bar-stacked.svg
 /usr/share/icons/breeze/actions/22/tool_color_eraser.svg
 /usr/share/icons/breeze/actions/22/exception.svg
@@ -2145,6 +2147,7 @@
 /usr/share/icons/breeze/actions/22/go-jump.svg
 /usr/share/icons/breeze/actions/22/skrooge_less.svg
 /usr/share/icons/breeze/actions/22/kmouth-phrase-new.svg
+/usr/share/icons/breeze/actions/22/like-liked-symbolic.svg
 /usr/share/icons/breeze/actions/22/im-invisible-user.svg
 /usr/share/icons/breeze/actions/22/application-menu.svg
 /usr/share/icons/breeze/actions/22/warnnext.svg
@@ -2168,6 +2171,7 @@
 /usr/share/icons/breeze/actions/22/view-financial-account-cash.svg
 /usr/share/icons/breeze/actions/22/transport-mode-flight.svg
 /usr/share/icons/breeze/actions/22/upindicator.svg
+/usr/share/icons/breeze/actions/22/like-symbolic.svg
 /usr/share/icons/breeze/actions/22/paper-color.svg
 /usr/share/icons/breeze/actions/22/skrooge_more.svg
 /usr/share/icons/breeze/actions/22/kstars_mw.svg
@@ -2267,7 +2271,6 @@
 /usr/share/icons/breeze/actions/22/view-pages-overview.svg
 /usr/share/icons/breeze/actions/22/mask-alpha.svg
 /usr/share/icons/breeze/actions/22/align-vertical-top-to-anchor.svg
-/usr/share/icons/breeze/actions/22/country-state-symbolic.svg
 /usr/share/icons/breeze/actions/22/draw-rectangle-rounded.svg
 /usr/share/icons/breeze/actions/22/code-function.svg
 /usr/share/icons/breeze/actions/22/format-node-line.svg
@@ -2597,7 +2600,6 @@
 /usr/share/icons/breeze/actions/22/deep-history.svg
 /usr/share/icons/breeze/actions/22/align-horizontal-baseline.svg
 /usr/share/icons/breeze/actions/22/blur.svg
-/usr/share/icons/breeze/actions/22/country-symbolic.svg
 /usr/share/icons/breeze/actions/22/debug-execute-from-cursor.svg
 /usr/share/icons/breeze/actions/22/add-subtitle.svg
 /usr/share/icons/breeze/actions/22/flag.svg
@@ -2652,6 +2654,7 @@
 /usr/share/icons/breeze/devices/16/media-optical.svg
 /usr/share/icons/breeze/devices/16/input-dialpad.svg
 /usr/share/icons/breeze/devices/16/media-optical-video.svg
+/usr/share/icons/breeze/devices/16/network-nfc.svg
 /usr/share/icons/breeze/devices/16/media-flash-memory-stick.svg
 /usr/share/icons/breeze/devices/16/keyboard-spacebar.svg
 /usr/share/icons/breeze/devices/16/network-wireless-hotspot.svg
@@ -2675,6 +2678,7 @@
 /usr/share/icons/breeze/devices/16/keyboard-caps-disabled.svg
 /usr/share/icons/breeze/devices/16/network-wireless-connected-100.svg
 /usr/share/icons/breeze/devices/16/multimedia-player-ipod-mini-blue.svg
+/usr/share/icons/breeze/devices/16/network-nfc-inactive.svg
 /usr/share/icons/breeze/devices/16/smartphone.svg
 /usr/share/icons/breeze/devices/16/network-wireless-bluetooth.svg
 /usr/share/icons/breeze/devices/16/computer.svg
@@ -2846,7 +2850,6 @@
 /usr/share/icons/breeze/mimetypes/32/text-x-csharp.svg
 /usr/share/icons/breeze/mimetypes/32/text-html.svg
 /usr/share/icons/breeze/mimetypes/32/package-x-generic.svg
-/usr/share/icons/breeze/mimetypes/32/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze/mimetypes/32/audio-midi.svg
 /usr/share/icons/breeze/mimetypes/32/application-x-ar.svg
 /usr/share/icons/breeze/mimetypes/32/text-x-install.svg
@@ -3060,7 +3063,6 @@
 /usr/share/icons/breeze/mimetypes/16/text-x-csharp.svg
 /usr/share/icons/breeze/mimetypes/16/text-html.svg
 /usr/share/icons/breeze/mimetypes/16/package-x-generic.svg
-/usr/share/icons/breeze/mimetypes/16/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze/mimetypes/16/audio-midi.svg
 /usr/share/icons/breeze/mimetypes/16/application-x-ar.svg
 /usr/share/icons/breeze/mimetypes/16/text-x-install.svg
@@ -3273,7 +3275,6 @@
 /usr/share/icons/breeze/mimetypes/64/text-x-csharp.svg
 /usr/share/icons/breeze/mimetypes/64/text-html.svg
 /usr/share/icons/breeze/mimetypes/64/package-x-generic.svg
-/usr/share/icons/breeze/mimetypes/64/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze/mimetypes/64/audio-midi.svg
 /usr/share/icons/breeze/mimetypes/64/application-x-ar.svg
 /usr/share/icons/breeze/mimetypes/64/text-x-install.svg
@@ -3487,7 +3488,6 @@
 /usr/share/icons/breeze/mimetypes/22/text-x-csharp.svg
 /usr/share/icons/breeze/mimetypes/22/text-html.svg
 /usr/share/icons/breeze/mimetypes/22/package-x-generic.svg
-/usr/share/icons/breeze/mimetypes/22/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze/mimetypes/22/audio-midi.svg
 /usr/share/icons/breeze/mimetypes/22/application-x-ar.svg
 /usr/share/icons/breeze/mimetypes/22/text-x-install.svg
@@ -3636,6 +3636,8 @@
 /usr/share/icons/breeze/mimetypes/22/virtualbox-vmdk.svg
 /usr/share/icons/breeze/mimetypes/22/text-x-po.svg
 /usr/share/icons/breeze/mimetypes/22/text-x-markdown.svg
+/usr/share/icons/breeze/mimetypes/48
+/usr/share/icons/breeze/mimetypes/48/inode-directory.svg
 /usr/share/icons/breeze/preferences
 /usr/share/icons/breeze/preferences/32
 /usr/share/icons/breeze/preferences/32/preferences-system-network-server-share-windows.svg
@@ -5108,6 +5110,7 @@
 /usr/share/icons/breeze/applets/32
 /usr/share/icons/breeze/applets/32/osd-rotate-ccw.svg
 /usr/share/icons/breeze/applets/32/osd-rotate-cw.svg
+/usr/share/icons/breeze/applets/32/osd-use-all.svg
 /usr/share/icons/breeze/applets/32/osd-rotate-flip.svg
 /usr/share/icons/breeze/applets/32/osd-sbs-sright.svg
 /usr/share/icons/breeze/applets/32/osd-shutd-screen.svg
@@ -5129,6 +5132,7 @@
 /usr/share/icons/breeze/applets/64/osd-rotate-cw.svg
 /usr/share/icons/breeze/applets/64/preferences-system-windows-effect-windowaperture.svg
 /usr/share/icons/breeze/applets/64/preferences-system-windows-effect-login.svg
+/usr/share/icons/breeze/applets/64/osd-use-all.svg
 /usr/share/icons/breeze/applets/64/preferences-system-windows-effect-flipswitch.svg
 /usr/share/icons/breeze/applets/64/preferences-system-windows-effect-wobblywindows.svg
 /usr/share/icons/breeze/applets/64/preferences-system-windows-effect-fade.svg
@@ -5219,6 +5223,7 @@
 /usr/share/icons/breeze/applets/128/user-mowgli.svg
 /usr/share/icons/breeze/applets/128/user-man.svg
 /usr/share/icons/breeze/applets/128/osd-rotate-cw.svg
+/usr/share/icons/breeze/applets/128/osd-use-all.svg
 /usr/share/icons/breeze/applets/128/user-grace-hopper.svg
 /usr/share/icons/breeze/applets/128/osd-rotate-flip.svg
 /usr/share/icons/breeze/applets/128/user-mahatma-gandhi.svg
@@ -5259,6 +5264,7 @@
 /usr/share/icons/breeze/applets/48/weather-snow-scattered-storm-symbolic.svg
 /usr/share/icons/breeze/applets/48/weather-freezing-storm-night.svg
 /usr/share/icons/breeze/applets/48/weather-freezing-scattered-rain-storm-symbolic.svg
+/usr/share/icons/breeze/applets/48/osd-use-all.svg
 /usr/share/icons/breeze/applets/48/weather-freezing-scattered-rain-storm-day.svg
 /usr/share/icons/breeze/applets/48/weather-showers-scattered.svg
 /usr/share/icons/breeze/applets/48/weather-freezing-scattered-rain-night-symbolic.svg
@@ -6082,6 +6088,7 @@
 /usr/share/icons/breeze-dark/actions/16/dialog-rows-and-columns.svg
 /usr/share/icons/breeze-dark/actions/16/view-left-close.svg
 /usr/share/icons/breeze-dark/actions/16/join.svg
+/usr/share/icons/breeze-dark/actions/16/like.svg
 /usr/share/icons/breeze-dark/actions/16/snap-page.svg
 /usr/share/icons/breeze-dark/actions/16/go-next-use.svg
 /usr/share/icons/breeze-dark/actions/16/document-share.svg
@@ -6211,7 +6218,6 @@
 /usr/share/icons/breeze-dark/actions/16/upload-media.svg
 /usr/share/icons/breeze-dark/actions/16/mail-signed-part.svg
 /usr/share/icons/breeze-dark/actions/16/view-app-grid-symbolic.svg
-/usr/share/icons/breeze-dark/actions/16/city-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/tab-detach.svg
 /usr/share/icons/breeze-dark/actions/16/format-border-set-all.svg
 /usr/share/icons/breeze-dark/actions/16/draw-polygon.svg
@@ -6631,6 +6637,7 @@
 /usr/share/icons/breeze-dark/actions/16/list-add-user.svg
 /usr/share/icons/breeze-dark/actions/16/edit-table-cell-merge.svg
 /usr/share/icons/breeze-dark/actions/16/view-restore-symbolic.svg
+/usr/share/icons/breeze-dark/actions/16/like-liked.svg
 /usr/share/icons/breeze-dark/actions/16/office-chart-bar-stacked.svg
 /usr/share/icons/breeze-dark/actions/16/mail-reply-sender-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/exception.svg
@@ -6826,6 +6833,7 @@
 /usr/share/icons/breeze-dark/actions/16/edit-undo-rtl-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/category2parent.svg
 /usr/share/icons/breeze-dark/actions/16/go-jump.svg
+/usr/share/icons/breeze-dark/actions/16/like-liked-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/im-invisible-user.svg
 /usr/share/icons/breeze-dark/actions/16/application-menu.svg
 /usr/share/icons/breeze-dark/actions/16/edit-clear-history.svg
@@ -6851,6 +6859,7 @@
 /usr/share/icons/breeze-dark/actions/16/mail-mark-unread-new.svg
 /usr/share/icons/breeze-dark/actions/16/view-financial-account-cash.svg
 /usr/share/icons/breeze-dark/actions/16/upindicator.svg
+/usr/share/icons/breeze-dark/actions/16/like-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/paper-color.svg
 /usr/share/icons/breeze-dark/actions/16/view-tasks-unscheduled-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/office-chart-line-percentage.svg
@@ -6954,7 +6963,6 @@
 /usr/share/icons/breeze-dark/actions/16/view-pages-overview.svg
 /usr/share/icons/breeze-dark/actions/16/mask-alpha.svg
 /usr/share/icons/breeze-dark/actions/16/window-shade-symbolic.svg
-/usr/share/icons/breeze-dark/actions/16/country-state-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/edit-select-all-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/draw-rectangle-rounded.svg
 /usr/share/icons/breeze-dark/actions/16/code-function.svg
@@ -7287,7 +7295,6 @@
 /usr/share/icons/breeze-dark/actions/16/deep-history.svg
 /usr/share/icons/breeze-dark/actions/16/align-horizontal-baseline.svg
 /usr/share/icons/breeze-dark/actions/16/blur.svg
-/usr/share/icons/breeze-dark/actions/16/country-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/debug-execute-from-cursor.svg
 /usr/share/icons/breeze-dark/actions/16/add-subtitle.svg
 /usr/share/icons/breeze-dark/actions/16/flag.svg
@@ -7316,6 +7323,7 @@
 /usr/share/icons/breeze-dark/actions/22/dialog-scripts.svg
 /usr/share/icons/breeze-dark/actions/22/view-left-close.svg
 /usr/share/icons/breeze-dark/actions/22/join.svg
+/usr/share/icons/breeze-dark/actions/22/like.svg
 /usr/share/icons/breeze-dark/actions/22/menu_new_sep.svg
 /usr/share/icons/breeze-dark/actions/22/snap-page.svg
 /usr/share/icons/breeze-dark/actions/22/labplot-xy-plot-two-axes-centered.svg
@@ -7455,7 +7463,6 @@
 /usr/share/icons/breeze-dark/actions/22/edit-image-face-add.svg
 /usr/share/icons/breeze-dark/actions/22/upload-media.svg
 /usr/share/icons/breeze-dark/actions/22/mail-signed-part.svg
-/usr/share/icons/breeze-dark/actions/22/city-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/tab-detach.svg
 /usr/share/icons/breeze-dark/actions/22/format-border-set-all.svg
 /usr/share/icons/breeze-dark/actions/22/draw-polygon.svg
@@ -7878,6 +7885,7 @@
 /usr/share/icons/breeze-dark/actions/22/view-web-browser-dom-tree.svg
 /usr/share/icons/breeze-dark/actions/22/list-add-user.svg
 /usr/share/icons/breeze-dark/actions/22/edit-table-cell-merge.svg
+/usr/share/icons/breeze-dark/actions/22/like-liked.svg
 /usr/share/icons/breeze-dark/actions/22/office-chart-bar-stacked.svg
 /usr/share/icons/breeze-dark/actions/22/tool_color_eraser.svg
 /usr/share/icons/breeze-dark/actions/22/exception.svg
@@ -8086,6 +8094,7 @@
 /usr/share/icons/breeze-dark/actions/22/go-jump.svg
 /usr/share/icons/breeze-dark/actions/22/skrooge_less.svg
 /usr/share/icons/breeze-dark/actions/22/kmouth-phrase-new.svg
+/usr/share/icons/breeze-dark/actions/22/like-liked-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/im-invisible-user.svg
 /usr/share/icons/breeze-dark/actions/22/application-menu.svg
 /usr/share/icons/breeze-dark/actions/22/warnnext.svg
@@ -8109,6 +8118,7 @@
 /usr/share/icons/breeze-dark/actions/22/view-financial-account-cash.svg
 /usr/share/icons/breeze-dark/actions/22/transport-mode-flight.svg
 /usr/share/icons/breeze-dark/actions/22/upindicator.svg
+/usr/share/icons/breeze-dark/actions/22/like-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/paper-color.svg
 /usr/share/icons/breeze-dark/actions/22/skrooge_more.svg
 /usr/share/icons/breeze-dark/actions/22/kstars_mw.svg
@@ -8211,7 +8221,6 @@
 /usr/share/icons/breeze-dark/actions/22/view-pages-overview.svg
 /usr/share/icons/breeze-dark/actions/22/mask-alpha.svg
 /usr/share/icons/breeze-dark/actions/22/align-vertical-top-to-anchor.svg
-/usr/share/icons/breeze-dark/actions/22/country-state-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/draw-rectangle-rounded.svg
 /usr/share/icons/breeze-dark/actions/22/code-function.svg
 /usr/share/icons/breeze-dark/actions/22/format-node-line.svg
@@ -8545,7 +8554,6 @@
 /usr/share/icons/breeze-dark/actions/22/deep-history.svg
 /usr/share/icons/breeze-dark/actions/22/align-horizontal-baseline.svg
 /usr/share/icons/breeze-dark/actions/22/blur.svg
-/usr/share/icons/breeze-dark/actions/22/country-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/debug-execute-from-cursor.svg
 /usr/share/icons/breeze-dark/actions/22/add-subtitle.svg
 /usr/share/icons/breeze-dark/actions/22/flag.svg
@@ -8620,6 +8628,7 @@
 /usr/share/icons/breeze-dark/devices/16/camera-photo-symbolic.svg
 /usr/share/icons/breeze-dark/devices/16/input-dialpad.svg
 /usr/share/icons/breeze-dark/devices/16/media-optical-video.svg
+/usr/share/icons/breeze-dark/devices/16/network-nfc.svg
 /usr/share/icons/breeze-dark/devices/16/media-flash-memory-stick.svg
 /usr/share/icons/breeze-dark/devices/16/keyboard-spacebar.svg
 /usr/share/icons/breeze-dark/devices/16/media-optical-symbolic.svg
@@ -8651,6 +8660,7 @@
 /usr/share/icons/breeze-dark/devices/16/network-wireless-connected-100.svg
 /usr/share/icons/breeze-dark/devices/16/drive-harddisk-system-symbolic.svg
 /usr/share/icons/breeze-dark/devices/16/multimedia-player-ipod-mini-blue.svg
+/usr/share/icons/breeze-dark/devices/16/network-nfc-inactive.svg
 /usr/share/icons/breeze-dark/devices/16/smartphone.svg
 /usr/share/icons/breeze-dark/devices/16/network-wireless-bluetooth.svg
 /usr/share/icons/breeze-dark/devices/16/input-dialpad-symbolic.svg
@@ -8831,7 +8841,6 @@
 /usr/share/icons/breeze-dark/mimetypes/32/text-x-csharp.svg
 /usr/share/icons/breeze-dark/mimetypes/32/text-html.svg
 /usr/share/icons/breeze-dark/mimetypes/32/package-x-generic.svg
-/usr/share/icons/breeze-dark/mimetypes/32/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze-dark/mimetypes/32/audio-midi.svg
 /usr/share/icons/breeze-dark/mimetypes/32/application-x-ar.svg
 /usr/share/icons/breeze-dark/mimetypes/32/text-x-install.svg
@@ -9047,7 +9056,6 @@
 /usr/share/icons/breeze-dark/mimetypes/16/text-x-csharp.svg
 /usr/share/icons/breeze-dark/mimetypes/16/text-html.svg
 /usr/share/icons/breeze-dark/mimetypes/16/package-x-generic.svg
-/usr/share/icons/breeze-dark/mimetypes/16/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze-dark/mimetypes/16/audio-midi.svg
 /usr/share/icons/breeze-dark/mimetypes/16/application-x-ar.svg
 /usr/share/icons/breeze-dark/mimetypes/16/text-x-install.svg
@@ -9262,7 +9270,6 @@
 /usr/share/icons/breeze-dark/mimetypes/64/text-x-csharp.svg
 /usr/share/icons/breeze-dark/mimetypes/64/text-html.svg
 /usr/share/icons/breeze-dark/mimetypes/64/package-x-generic.svg
-/usr/share/icons/breeze-dark/mimetypes/64/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze-dark/mimetypes/64/audio-midi.svg
 /usr/share/icons/breeze-dark/mimetypes/64/application-x-ar.svg
 /usr/share/icons/breeze-dark/mimetypes/64/text-x-install.svg
@@ -9477,7 +9484,6 @@
 /usr/share/icons/breeze-dark/mimetypes/22/text-x-csharp.svg
 /usr/share/icons/breeze-dark/mimetypes/22/text-html.svg
 /usr/share/icons/breeze-dark/mimetypes/22/package-x-generic.svg
-/usr/share/icons/breeze-dark/mimetypes/22/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze-dark/mimetypes/22/audio-midi.svg
 /usr/share/icons/breeze-dark/mimetypes/22/application-x-ar.svg
 /usr/share/icons/breeze-dark/mimetypes/22/text-x-install.svg
@@ -9627,6 +9633,8 @@
 /usr/share/icons/breeze-dark/mimetypes/22/virtualbox-vmdk.svg
 /usr/share/icons/breeze-dark/mimetypes/22/text-x-po.svg
 /usr/share/icons/breeze-dark/mimetypes/22/text-x-markdown.svg
+/usr/share/icons/breeze-dark/mimetypes/48
+/usr/share/icons/breeze-dark/mimetypes/48/inode-directory.svg
 /usr/share/icons/breeze-dark/preferences
 /usr/share/icons/breeze-dark/preferences/32
 /usr/share/icons/breeze-dark/preferences/32/preferences-system-network-server-share-windows.svg
@@ -11221,6 +11229,7 @@
 /usr/share/icons/breeze-dark/applets/32
 /usr/share/icons/breeze-dark/applets/32/osd-rotate-ccw.svg
 /usr/share/icons/breeze-dark/applets/32/osd-rotate-cw.svg
+/usr/share/icons/breeze-dark/applets/32/osd-use-all.svg
 /usr/share/icons/breeze-dark/applets/32/osd-rotate-flip.svg
 /usr/share/icons/breeze-dark/applets/32/osd-sbs-sright.svg
 /usr/share/icons/breeze-dark/applets/32/osd-shutd-screen.svg
@@ -11242,6 +11251,7 @@
 /usr/share/icons/breeze-dark/applets/64/osd-rotate-cw.svg
 /usr/share/icons/breeze-dark/applets/64/preferences-system-windows-effect-windowaperture.svg
 /usr/share/icons/breeze-dark/applets/64/preferences-system-windows-effect-login.svg
+/usr/share/icons/breeze-dark/applets/64/osd-use-all.svg
 /usr/share/icons/breeze-dark/applets/64/preferences-system-windows-effect-flipswitch.svg
 /usr/share/icons/breeze-dark/applets/64/preferences-system-windows-effect-wobblywindows.svg
 /usr/share/icons/breeze-dark/applets/64/preferences-system-windows-effect-fade.svg
@@ -11332,6 +11342,7 @@
 /usr/share/icons/breeze-dark/applets/128/user-mowgli.svg
 /usr/share/icons/breeze-dark/applets/128/user-man.svg
 /usr/share/icons/breeze-dark/applets/128/osd-rotate-cw.svg
+/usr/share/icons/breeze-dark/applets/128/osd-use-all.svg
 /usr/share/icons/breeze-dark/applets/128/user-grace-hopper.svg
 /usr/share/icons/breeze-dark/applets/128/osd-rotate-flip.svg
 /usr/share/icons/breeze-dark/applets/128/user-mahatma-gandhi.svg
@@ -11372,6 +11383,7 @@
 /usr/share/icons/breeze-dark/applets/48/weather-snow-scattered-storm-symbolic.svg
 /usr/share/icons/breeze-dark/applets/48/weather-freezing-storm-night.svg
 /usr/share/icons/breeze-dark/applets/48/weather-freezing-scattered-rain-storm-symbolic.svg
+/usr/share/icons/breeze-dark/applets/48/osd-use-all.svg
 /usr/share/icons/breeze-dark/applets/48/weather-freezing-scattered-rain-storm-day.svg
 /usr/share/icons/breeze-dark/applets/48/weather-showers-scattered.svg
 /usr/share/icons/breeze-dark/applets/48/weather-freezing-scattered-rain-night-symbolic.svg
@@ -12554,6 +12566,7 @@
 /usr/share/icons/breeze/actions/16/selection-make-bitmap-copy-symbolic.svg
 /usr/share/icons/breeze/actions/16/view-app-grid-symbolic.svg
 /usr/share/icons/breeze/actions/16/view-pages-facing-first-centered-symbolic.svg
+/usr/share/icons/breeze/actions/16/city-symbolic.svg
 /usr/share/icons/breeze/actions/16/draw-halfcircle3-symbolic.svg
 /usr/share/icons/breeze/actions/16/enumerate.svg
 /usr/share/icons/breeze/actions/16/kt-stop.svg
@@ -14056,6 +14069,7 @@
 /usr/share/icons/breeze/actions/16/gtk-floppy-symbolic.svg
 /usr/share/icons/breeze/actions/16/tool_review.svg
 /usr/share/icons/breeze/actions/16/irc-join-channel.svg
+/usr/share/icons/breeze/actions/16/country-state-symbolic.svg
 /usr/share/icons/breeze/actions/16/dialog-icon-preview.svg
 /usr/share/icons/breeze/actions/16/help-latex-symbolic.svg
 /usr/share/icons/breeze/actions/16/edit-select-all-symbolic.svg
@@ -14821,6 +14835,7 @@
 /usr/share/icons/breeze/actions/16/object-stroke.svg
 /usr/share/icons/breeze/actions/16/colormanagement-symbolic.svg
 /usr/share/icons/breeze/actions/16/edit-clone-unlink-symbolic.svg
+/usr/share/icons/breeze/actions/16/country-symbolic.svg
 /usr/share/icons/breeze/actions/16/labplot-auto-scale-x.svg
 /usr/share/icons/breeze/actions/16/view-list-icons-symbolic.svg
 /usr/share/icons/breeze/actions/16/distribute-horizontal-right-symbolic.svg
@@ -15151,6 +15166,7 @@
 /usr/share/icons/breeze/actions/22/download-later-symbolic.svg
 /usr/share/icons/breeze/actions/22/edit-node-symbolic.svg
 /usr/share/icons/breeze/actions/22/view-pages-facing-first-centered-symbolic.svg
+/usr/share/icons/breeze/actions/22/city-symbolic.svg
 /usr/share/icons/breeze/actions/22/draw-halfcircle3-symbolic.svg
 /usr/share/icons/breeze/actions/22/enumerate.svg
 /usr/share/icons/breeze/actions/22/kt-stop.svg
@@ -16704,6 +16720,7 @@
 /usr/share/icons/breeze/actions/22/timeline-insert-symbolic.svg
 /usr/share/icons/breeze/actions/22/tool_review.svg
 /usr/share/icons/breeze/actions/22/irc-join-channel.svg
+/usr/share/icons/breeze/actions/22/country-state-symbolic.svg
 /usr/share/icons/breeze/actions/22/calligraphy-symbolic.svg
 /usr/share/icons/breeze/actions/22/help-latex-symbolic.svg
 /usr/share/icons/breeze/actions/22/edit-select-all-symbolic.svg
@@ -17503,6 +17520,7 @@
 /usr/share/icons/breeze/actions/22/gtk-no.svg
 /usr/share/icons/breeze/actions/22/colormanagement-symbolic.svg
 /usr/share/icons/breeze/actions/22/edit-clone-unlink-symbolic.svg
+/usr/share/icons/breeze/actions/22/country-symbolic.svg
 /usr/share/icons/breeze/actions/22/labplot-auto-scale-x.svg
 /usr/share/icons/breeze/actions/22/document-save-as-template-symbolic.svg
 /usr/share/icons/breeze/actions/22/view-list-icons-symbolic.svg
@@ -18058,6 +18076,7 @@
 /usr/share/icons/breeze/mimetypes/32/application-x-sqlite3.svg
 /usr/share/icons/breeze/mimetypes/32/application-vnd.oasis.opendocument.drawing.svg
 /usr/share/icons/breeze/mimetypes/32/application-vnd.ms-word.document.macroenabled.12.svg
+/usr/share/icons/breeze/mimetypes/32/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze/mimetypes/32/font-otf.svg
 /usr/share/icons/breeze/mimetypes/32/application-vnd.sun.xml.math.svg
 /usr/share/icons/breeze/mimetypes/32/text-vcalendar.svg
@@ -18363,6 +18382,7 @@
 /usr/share/icons/breeze/mimetypes/16/application-x-sqlite3.svg
 /usr/share/icons/breeze/mimetypes/16/application-vnd.oasis.opendocument.drawing.svg
 /usr/share/icons/breeze/mimetypes/16/application-vnd.ms-word.document.macroenabled.12.svg
+/usr/share/icons/breeze/mimetypes/16/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze/mimetypes/16/font-otf.svg
 /usr/share/icons/breeze/mimetypes/16/application-vnd.sun.xml.math.svg
 /usr/share/icons/breeze/mimetypes/16/text-vcalendar.svg
@@ -18670,6 +18690,7 @@
 /usr/share/icons/breeze/mimetypes/64/application-x-sqlite3.svg
 /usr/share/icons/breeze/mimetypes/64/application-vnd.oasis.opendocument.drawing.svg
 /usr/share/icons/breeze/mimetypes/64/application-vnd.ms-word.document.macroenabled.12.svg
+/usr/share/icons/breeze/mimetypes/64/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze/mimetypes/64/font-otf.svg
 /usr/share/icons/breeze/mimetypes/64/application-vnd.sun.xml.math.svg
 /usr/share/icons/breeze/mimetypes/64/text-vcalendar.svg
@@ -18974,6 +18995,7 @@
 /usr/share/icons/breeze/mimetypes/22/application-x-sqlite3.svg
 /usr/share/icons/breeze/mimetypes/22/application-vnd.oasis.opendocument.drawing.svg
 /usr/share/icons/breeze/mimetypes/22/application-vnd.ms-word.document.macroenabled.12.svg
+/usr/share/icons/breeze/mimetypes/22/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze/mimetypes/22/font-otf.svg
 /usr/share/icons/breeze/mimetypes/22/application-vnd.sun.xml.math.svg
 /usr/share/icons/breeze/mimetypes/22/text-vcalendar.svg
@@ -20951,6 +20973,7 @@
 /usr/share/icons/breeze-dark/actions/16/edit-node-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/selection-make-bitmap-copy-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/view-pages-facing-first-centered-symbolic.svg
+/usr/share/icons/breeze-dark/actions/16/city-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/draw-halfcircle3-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/enumerate.svg
 /usr/share/icons/breeze-dark/actions/16/kt-stop.svg
@@ -22329,6 +22352,7 @@
 /usr/share/icons/breeze-dark/actions/16/gtk-floppy-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/tool_review.svg
 /usr/share/icons/breeze-dark/actions/16/irc-join-channel.svg
+/usr/share/icons/breeze-dark/actions/16/country-state-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/dialog-icon-preview.svg
 /usr/share/icons/breeze-dark/actions/16/help-latex-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/foreign_green-symbolic.svg
@@ -23044,6 +23068,7 @@
 /usr/share/icons/breeze-dark/actions/16/object-stroke.svg
 /usr/share/icons/breeze-dark/actions/16/colormanagement-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/edit-clone-unlink-symbolic.svg
+/usr/share/icons/breeze-dark/actions/16/country-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/labplot-auto-scale-x.svg
 /usr/share/icons/breeze-dark/actions/16/view-list-icons-symbolic.svg
 /usr/share/icons/breeze-dark/actions/16/distribute-horizontal-right-symbolic.svg
@@ -23372,6 +23397,7 @@
 /usr/share/icons/breeze-dark/actions/22/download-later-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/edit-node-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/view-pages-facing-first-centered-symbolic.svg
+/usr/share/icons/breeze-dark/actions/22/city-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/draw-halfcircle3-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/enumerate.svg
 /usr/share/icons/breeze-dark/actions/22/kt-stop.svg
@@ -24912,6 +24938,7 @@
 /usr/share/icons/breeze-dark/actions/22/timeline-insert-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/tool_review.svg
 /usr/share/icons/breeze-dark/actions/22/irc-join-channel.svg
+/usr/share/icons/breeze-dark/actions/22/country-state-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/calligraphy-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/help-latex-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/edit-select-all-symbolic.svg
@@ -25707,6 +25734,7 @@
 /usr/share/icons/breeze-dark/actions/22/gtk-no.svg
 /usr/share/icons/breeze-dark/actions/22/colormanagement-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/edit-clone-unlink-symbolic.svg
+/usr/share/icons/breeze-dark/actions/22/country-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/labplot-auto-scale-x.svg
 /usr/share/icons/breeze-dark/actions/22/document-save-as-template-symbolic.svg
 /usr/share/icons/breeze-dark/actions/22/view-list-icons-symbolic.svg
@@ -26218,6 +26246,7 @@
 /usr/share/icons/breeze-dark/mimetypes/32/application-x-sqlite3.svg
 /usr/share/icons/breeze-dark/mimetypes/32/application-vnd.oasis.opendocument.drawing.svg
 /usr/share/icons/breeze-dark/mimetypes/32/application-vnd.ms-word.document.macroenabled.12.svg
+/usr/share/icons/breeze-dark/mimetypes/32/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze-dark/mimetypes/32/font-otf.svg
 /usr/share/icons/breeze-dark/mimetypes/32/application-vnd.sun.xml.math.svg
 /usr/share/icons/breeze-dark/mimetypes/32/text-vcalendar.svg
@@ -26521,6 +26550,7 @@
 /usr/share/icons/breeze-dark/mimetypes/16/application-x-sqlite3.svg
 /usr/share/icons/breeze-dark/mimetypes/16/application-vnd.oasis.opendocument.drawing.svg
 /usr/share/icons/breeze-dark/mimetypes/16/application-vnd.ms-word.document.macroenabled.12.svg
+/usr/share/icons/breeze-dark/mimetypes/16/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze-dark/mimetypes/16/font-otf.svg
 /usr/share/icons/breeze-dark/mimetypes/16/application-vnd.sun.xml.math.svg
 /usr/share/icons/breeze-dark/mimetypes/16/text-vcalendar.svg
@@ -26826,6 +26856,7 @@
 /usr/share/icons/breeze-dark/mimetypes/64/application-x-sqlite3.svg
 /usr/share/icons/breeze-dark/mimetypes/64/application-vnd.oasis.opendocument.drawing.svg
 /usr/share/icons/breeze-dark/mimetypes/64/application-vnd.ms-word.document.macroenabled.12.svg
+/usr/share/icons/breeze-dark/mimetypes/64/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze-dark/mimetypes/64/font-otf.svg
 /usr/share/icons/breeze-dark/mimetypes/64/application-vnd.sun.xml.math.svg
 /usr/share/icons/breeze-dark/mimetypes/64/text-vcalendar.svg
@@ -27129,6 +27160,7 @@
 /usr/share/icons/breeze-dark/mimetypes/22/application-x-sqlite3.svg
 /usr/share/icons/breeze-dark/mimetypes/22/application-vnd.oasis.opendocument.drawing.svg
 /usr/share/icons/breeze-dark/mimetypes/22/application-vnd.ms-word.document.macroenabled.12.svg
+/usr/share/icons/breeze-dark/mimetypes/22/application-x-audacity-project+sqlite3.svg
 /usr/share/icons/breeze-dark/mimetypes/22/font-otf.svg
 /usr/share/icons/breeze-dark/mimetypes/22/application-vnd.sun.xml.math.svg
 /usr/share/icons/breeze-dark/mimetypes/22/text-vcalendar.svg
@@ -28320,6 +28352,6 @@
 /usr/share/icons/breeze-dark/status/22/network-wireless-signal-weak-symbolic.svg
 /usr/share/icons/breeze-dark/status/22@3x
 /usr/share/icons/breeze-dark/status/22@2x
-/lib/libKF6BreezeIcons.so.6.32.0
+/lib/libKF6BreezeIcons.so.6.33.0
 /lib/libKF6BreezeIcons.so.6
 /lib/libKF6BreezeIcons.so

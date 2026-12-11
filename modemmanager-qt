@@ -1,12 +1,12 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6ModemManagerQt
 /usr/lib/cmake/KF6ModemManagerQt/KF6ModemManagerQtTargets-release.cmake
 /usr/lib/cmake/KF6ModemManagerQt/KF6ModemManagerQtConfigVersion.cmake
 /usr/lib/cmake/KF6ModemManagerQt/KF6ModemManagerQtConfig.cmake
 /usr/lib/cmake/KF6ModemManagerQt/KF6ModemManagerQtTargets.cmake
-/usr/lib/libKF6ModemManagerQt.so.6.32.0
 /usr/lib/libKF6ModemManagerQt.so.6
+/usr/lib/libKF6ModemManagerQt.so.6.33.0
 /usr/share/qlogging-categories6
 /usr/share/qlogging-categories6/modemmanagerqt.categories
 /usr/share/qlogging-categories6/modemmanagerqt.renamecategories
@@ -59,7 +59,7 @@
 /usr/include/KF6/ModemManagerQt/ModemManagerQt/ModemDevice
 /usr/include/KF6/ModemManagerQt/ModemManagerQt/ModemTime
 /usr/include/KF6/ModemManagerQt/ModemManagerQt/Sms
-/lib/libKF6ModemManagerQt.so.6.32.0
+/lib/libKF6ModemManagerQt.so.6.33.0
 /lib/libKF6ModemManagerQt.so.6
 /lib/libKF6ModemManagerQt.so
 /lib/cmake/KF6ModemManagerQt/KF6ModemManagerQtConfig.cmake

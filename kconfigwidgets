@@ -1,14 +1,14 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6ConfigWidgets
 /usr/lib/cmake/KF6ConfigWidgets/KF6ConfigWidgetsConfigVersion.cmake
 /usr/lib/cmake/KF6ConfigWidgets/KF6ConfigWidgetsConfig.cmake
 /usr/lib/cmake/KF6ConfigWidgets/KF6ConfigWidgetsTargets.cmake
 /usr/lib/cmake/KF6ConfigWidgets/KF6ConfigWidgetsTargets-release.cmake
+/usr/lib/libKF6ConfigWidgets.so.6.33.0
 /usr/lib/libKF6ConfigWidgets.so.6
 /usr/lib/plugins/designer
 /usr/lib/plugins/designer/kconfigwidgets6widgets.so
-/usr/lib/libKF6ConfigWidgets.so.6.32.0
 /usr/share/locale
 /usr/share/locale/ms
 /usr/share/locale/ms/LC_MESSAGES
@@ -474,7 +474,7 @@
 /usr/include/KF6/KConfigWidgets/KCodecAction
 /usr/include/KF6/KConfigWidgets/klanguagebutton.h
 /usr/include/KF6/KConfigWidgets/KStandardAction
-/lib/libKF6ConfigWidgets.so.6.32.0
+/lib/libKF6ConfigWidgets.so.6.33.0
 /lib/libKF6ConfigWidgets.so.6
 /lib/libKF6ConfigWidgets.so
 /lib/plugins/designer/kconfigwidgets6widgets.so

@@ -1,11 +1,11 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6GlobalAccel
 /usr/lib/cmake/KF6GlobalAccel/KF6GlobalAccelTargets.cmake
 /usr/lib/cmake/KF6GlobalAccel/KF6GlobalAccelConfigVersion.cmake
 /usr/lib/cmake/KF6GlobalAccel/KF6GlobalAccelConfig.cmake
 /usr/lib/cmake/KF6GlobalAccel/KF6GlobalAccelTargets-release.cmake
-/usr/lib/libKF6GlobalAccel.so.6.32.0
+/usr/lib/libKF6GlobalAccel.so.6.33.0
 /usr/lib/libKF6GlobalAccel.so.6
 /usr/share/locale/ms/LC_MESSAGES
 /usr/share/locale/ms/LC_MESSAGES/kglobalaccel6_qt.qm
@@ -224,7 +224,7 @@
 /usr/include/KF6/KGlobalAccel/kglobalaccel.h
 /usr/include/KF6/KGlobalAccel/kglobalaccel_version.h
 /usr/include/KF6/KGlobalAccel/KGlobalAccel
-/lib/libKF6GlobalAccel.so.6.32.0
+/lib/libKF6GlobalAccel.so.6.33.0
 /lib/libKF6GlobalAccel.so.6
 /lib/libKF6GlobalAccel.so
 /lib/cmake/KF6GlobalAccel/KF6GlobalAccelConfig.cmake

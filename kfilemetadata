@@ -1,14 +1,15 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6FileMetaData
 /usr/lib/cmake/KF6FileMetaData/KF6FileMetaDataConfigVersion.cmake
 /usr/lib/cmake/KF6FileMetaData/KF6FileMetaDataConfig.cmake
 /usr/lib/cmake/KF6FileMetaData/KF6FileMetaDataTargets.cmake
 /usr/lib/cmake/KF6FileMetaData/KF6FileMetaDataTargets-release.cmake
-/usr/lib/libKF6FileMetaData.so.6.32.0
+/usr/lib/libKF6FileMetaData.so.6.33.0
 /usr/lib/plugins/kf6/kfilemetadata
 /usr/lib/plugins/kf6/kfilemetadata/kfilemetadata_odfextractor.so
 /usr/lib/plugins/kf6/kfilemetadata/kfilemetadata_fb2extractor.so
+/usr/lib/plugins/kf6/kfilemetadata/kfilemetadata_csvextractor.so
 /usr/lib/plugins/kf6/kfilemetadata/kfilemetadata_plaintextextractor.so
 /usr/lib/plugins/kf6/kfilemetadata/kfilemetadata_epubextractor.so
 /usr/lib/plugins/kf6/kfilemetadata/kfilemetadata_exiv2extractor.so
@@ -24,6 +25,7 @@
 /usr/lib/plugins/kf6/kfilemetadata/kfilemetadata_poextractor.so
 /usr/lib/plugins/kf6/kfilemetadata/kfilemetadata_krita.so
 /usr/lib/plugins/kf6/kfilemetadata/kfilemetadata_postscriptdscextractor.so
+/usr/lib/libKF6FileMetaData.so.3
 /usr/share/locale
 /usr/share/locale/nn
 /usr/share/locale/nn/LC_MESSAGES
@@ -247,7 +249,7 @@
 /usr/include/KF6/KFileMetaData/kfilemetadata_version.h
 /usr/bin
 /usr/bin/kfilemetadata_dump6
-/lib/libKF6FileMetaData.so.6.32.0
+/lib/libKF6FileMetaData.so.6.33.0
 /lib/libKF6FileMetaData.so.3
 /lib/libKF6FileMetaData.so
 /lib/cmake/KF6FileMetaData/KF6FileMetaDataTargets.cmake
@@ -258,6 +260,7 @@
 /lib/plugins/kf6/kfilemetadata/kfilemetadata_ffmpegextractor.so
 /lib/plugins/kf6/kfilemetadata/kfilemetadata_epubextractor.so
 /lib/plugins/kf6/kfilemetadata/kfilemetadata_plaintextextractor.so
+/lib/plugins/kf6/kfilemetadata/kfilemetadata_csvextractor.so
 /lib/plugins/kf6/kfilemetadata/kfilemetadata_poextractor.so
 /lib/plugins/kf6/kfilemetadata/kfilemetadata_xmlextractor.so
 /lib/plugins/kf6/kfilemetadata/kfilemetadata_postscriptdscextractor.so

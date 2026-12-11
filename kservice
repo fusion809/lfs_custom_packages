@@ -1,4 +1,4 @@
-6.32.0
+6.33.0
 /usr/lib
 /usr/lib/cmake/KF6Service
 /usr/lib/cmake/KF6Service/KF6ServiceTargets.cmake
@@ -6,7 +6,7 @@
 /usr/lib/cmake/KF6Service/KF6ServiceTargets-release.cmake
 /usr/lib/cmake/KF6Service/KF6ServiceConfigVersion.cmake
 /usr/lib/libKF6Service.so.6
-/usr/lib/libKF6Service.so.6.32.0
+/usr/lib/libKF6Service.so.6.33.0
 /usr/share/locale
 /usr/share/locale/ms
 /usr/share/locale/ms/LC_MESSAGES
@@ -331,6 +331,9 @@
 /usr/share/man/de/man8/kbuildsycoca6.8
 /usr/share/man/sl/man8
 /usr/share/man/sl/man8/kbuildsycoca6.8
+/usr/share/man/ar
+/usr/share/man/ar/man8
+/usr/share/man/ar/man8/kbuildsycoca6.8
 /usr/share/man/ca@valencia/man8
 /usr/share/man/ca@valencia/man8/kbuildsycoca6.8
 /usr/share/man/man8
@@ -363,7 +366,7 @@
 /usr/include/KF6/KService/ksycoca.h
 /usr/bin
 /usr/bin/kbuildsycoca6
-/lib/libKF6Service.so.6.32.0
+/lib/libKF6Service.so.6.33.0
 /lib/libKF6Service.so.6
 /lib/libKF6Service.so
 /bin/kbuildsycoca6
