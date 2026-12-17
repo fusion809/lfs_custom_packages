@@ -1,10 +1,10 @@
-0.19
+0.19.1
 /usr/lib
+/usr/lib/libpciaccess.so.0.11.1
+/usr/lib/libpciaccess.so.0
+/usr/lib/libpciaccess.so
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/pciaccess.pc
-/usr/lib/libpciaccess.so
-/usr/lib/libpciaccess.so.0
-/usr/lib/libpciaccess.so.0.11.1
 /usr/include
 /usr/include/pciaccess.h
 /lib/pkgconfig

@@ -1,6 +1,5 @@
 3.10.3
 /etc/profile.d/maven.sh
-/opt/maven/lib
 /opt/maven/lib/wagon-provider-api-3.5.3.jar
 /opt/maven/lib/gson.license
 /opt/maven/lib/maven-jline-3.10.3.jar
@@ -80,7 +79,6 @@
 /opt/maven/conf/logging/simplelogger.properties
 /opt/maven/conf/settings.xml
 /opt/maven/conf/toolchains.xml
-/opt/maven/boot
 /opt/maven/boot/plexus-classworlds.license
 /opt/maven/boot/plexus-classworlds-2.12.2.jar
 /opt/maven/bin/mvn.cmd
@@ -89,3 +87,4 @@
 /opt/maven/bin/mvnDebug.cmd
 /opt/maven/bin/mvnyjp
 /opt/maven/bin/mvn
+/opt/sagemath-git-6a8ccf05caaac271b2da4cbd3f5403535e0292e6/var/tmp/sage/build/fflas_ffpack-2.5.0+sage-2026-10-18/src/autotune/arithprog-blocksize-autotune.log

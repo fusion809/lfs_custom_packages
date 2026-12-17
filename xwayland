@@ -1,14 +1,13 @@
-24.1.15
+26.1.0
 /usr/lib/xorg
 /usr/lib/xorg/protocol.txt
-/usr/lib/pkgconfig
-/usr/lib/pkgconfig/xwayland.pc
 /usr/share/man/man1
 /usr/share/man/man1/Xserver.1
 /usr/share/man/man1/Xwayland.1
+/usr/share/pkgconfig
+/usr/share/pkgconfig/xwayland.pc
 /usr/share/applications
 /usr/share/applications/org.freedesktop.Xwayland.desktop
 /usr/bin
 /usr/bin/Xwayland
 /lib/xorg
-/lib/pkgconfig

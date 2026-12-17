@@ -1,4 +1,4 @@
-3.12
+3.12.1
 /usr/lib
 /usr/lib/libsepol.so
 /usr/lib/libsepol.a
@@ -67,3 +67,4 @@
 /usr/bin/sepol_check_access
 /usr/bin/sepol_validate_transition
 /usr/bin/sepol_compute_member
+/opt/sagemath-git-6a8ccf05caaac271b2da4cbd3f5403535e0292e6/var/tmp/sage/build/fflas_ffpack-2.5.0+sage-2026-10-18/src/autotune/charpoly-LUK-ArithProg-autotune.log

@@ -1,4 +1,4 @@
-21.1.26
+26.1.0
 /usr/lib/xorg
 /usr/lib/xorg/modules
 /usr/lib/xorg/modules/input
@@ -60,7 +60,6 @@
 /usr/include/xorg/xf86xvmc.h
 /usr/include/xorg/inputstr.h
 /usr/include/xorg/region.h
-/usr/include/xorg/registry.h
 /usr/include/xorg/exa.h
 /usr/include/xorg/xf86Crtc.h
 /usr/include/xorg/xf86Optrec.h
@@ -76,13 +75,11 @@
 /usr/include/xorg/screenint.h
 /usr/include/xorg/fourcc.h
 /usr/include/xorg/dixfontstr.h
-/usr/include/xorg/closestr.h
 /usr/include/xorg/xf86Pci.h
 /usr/include/xorg/dixgrabs.h
 /usr/include/xorg/privates.h
 /usr/include/xorg/mizerarc.h
 /usr/include/xorg/miline.h
-/usr/include/xorg/xf86MatchDrivers.h
 /usr/include/xorg/xvdix.h
 /usr/include/xorg/property.h
 /usr/include/xorg/Xprintf.h
@@ -102,7 +99,6 @@
 /usr/include/xorg/dixaccess.h
 /usr/include/xorg/propertyst.h
 /usr/include/xorg/scrnintstr.h
-/usr/include/xorg/xserver_poll.h
 /usr/include/xorg/selection.h
 /usr/include/xorg/mistruct.h
 /usr/include/xorg/os.h
@@ -124,7 +120,6 @@
 /usr/include/xorg/xkbrules.h
 /usr/include/xorg/regionstr.h
 /usr/include/xorg/vbe.h
-/usr/include/xorg/XIstubs.h
 /usr/include/xorg/xf86Privstr.h
 /usr/include/xorg/miscstruct.h
 /usr/include/xorg/rgb.h
@@ -137,7 +132,6 @@
 /usr/include/xorg/window.h
 /usr/include/xorg/servermd.h
 /usr/include/xorg/i2c_def.h
-/usr/include/xorg/xace.h
 /usr/include/xorg/shadow.h
 /usr/include/xorg/xf86_OSproc.h
 /usr/include/xorg/xf86xv.h
@@ -160,12 +154,10 @@
 /usr/include/xorg/fbpict.h
 /usr/include/xorg/xf86Optionstr.h
 /usr/include/xorg/damagestr.h
-/usr/include/xorg/xacestr.h
 /usr/include/xorg/sarea.h
 /usr/include/xorg/xf86_OSlib.h
 /usr/include/xorg/opaque.h
 /usr/include/xorg/xf86int10.h
-/usr/include/xorg/dbestruct.h
 /usr/include/xorg/exevents.h
 /usr/include/xorg/xvmcext.h
 /usr/include/xorg/picture.h
@@ -177,7 +169,6 @@
 /usr/include/xorg/misyncshm.h
 /usr/include/xorg/micmap.h
 /usr/include/xorg/xisb.h
-/usr/include/xorg/glx_extinit.h
 /usr/include/xorg/xf86RandR12.h
 /usr/include/xorg/picturestr.h
 /usr/include/xorg/mipointer.h
