@@ -1,17 +1,15 @@
-2.91.0
+2.91.1
 /usr/lib
-/usr/lib/libgthread-2.0.so.0.9100.0
 /usr/lib/libgirepository-2.0.so
-/usr/lib/libgio-2.0.so.0.9100.0
 /usr/lib/libgirepository-1.0.so.1
-/usr/lib/libgirepository-2.0.so.0.9100.0
+/usr/lib/libgthread-2.0.so.0.9101.0
+/usr/lib/libgmodule-2.0.so.0.9101.0
 /usr/lib/libgobject-2.0.so
 /usr/lib/libglib-2.0.so.0
 /usr/lib/libgmodule-2.0.so
 /usr/lib/libgthread-2.0.so
-/usr/lib/libgobject-2.0.so.0.9100.0
+/usr/lib/libglib-2.0.so.0.9101.0
 /usr/lib/libgirepository-1.0.so
-/usr/lib/libglib-2.0.so.0.9100.0
 /usr/lib/libgthread-2.0.so.0
 /usr/lib/glib-2.0/include
 /usr/lib/glib-2.0/include/glibconfig.h
@@ -20,6 +18,8 @@
 /usr/lib/libgirepository-2.0.so.0
 /usr/lib/libgio-2.0.so.0
 /usr/lib/libgobject-2.0.so.0
+/usr/lib/libgio-2.0.so.0.9101.0
+/usr/lib/libgirepository-2.0.so.0.9101.0
 /usr/lib/libgirepository-1.0.so.1.0.0
 /usr/lib/libgio-2.0.so
 /usr/lib/girepository-1.0
@@ -44,7 +44,6 @@
 /usr/lib/girepository-1.0/DBus-1.0.typelib
 /usr/lib/girepository-1.0/xft-2.0.typelib
 /usr/lib/girepository-1.0/win32-1.0.typelib
-/usr/lib/libgmodule-2.0.so.0.9100.0
 /usr/lib/libglib-2.0.so
 /usr/lib/gobject-introspection/giscanner
 /usr/lib/gobject-introspection/giscanner/docwriter.py
@@ -146,6 +145,7 @@
 /usr/lib/gobject-introspection/giscanner/xmlwriter.py
 /usr/lib/gobject-introspection/giscanner/ccompiler.py
 /usr/lib/gobject-introspection/giscanner/docmain.py
+/usr/lib/libgobject-2.0.so.0.9101.0
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/gio-unix-2.0.pc
 /usr/lib/pkgconfig/gio-2.0.pc
@@ -399,8 +399,8 @@
 /usr/share/gettext/its/gschema.its
 /usr/share/gettext/its/gschema.loc
 /usr/share/gdb/auto-load/usr/lib
-/usr/share/gdb/auto-load/usr/lib/libgobject-2.0.so.0.9100.0-gdb.py
-/usr/share/gdb/auto-load/usr/lib/libglib-2.0.so.0.9100.0-gdb.py
+/usr/share/gdb/auto-load/usr/lib/libgobject-2.0.so.0.9101.0-gdb.py
+/usr/share/gdb/auto-load/usr/lib/libglib-2.0.so.0.9101.0-gdb.py
 /usr/share/man/man1
 /usr/share/man/man1/g-ir-compiler.1
 /usr/share/man/man1/g-ir-generate.1
