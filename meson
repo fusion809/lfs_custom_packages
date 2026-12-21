@@ -1,5 +1,5 @@
-1.12.1
-/usr/share/zsh/site-functions
-/usr/share/zsh/site-functions/_meson
+1.13.0
 /usr/share/bash-completion/completions
 /usr/share/bash-completion/completions/meson
+/usr/share/zsh/site-functions
+/usr/share/zsh/site-functions/_meson
