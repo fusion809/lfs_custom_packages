@@ -1,6 +1,6 @@
-9.2.1588
+9.2.1589
 /usr/share/doc
-/usr/share/doc/vim-9.2.1588
+/usr/share/doc/vim-9.2.1589
 /usr/share/man/ja/man1/vimdiff.1
 /usr/share/man/ja/man1/xxd.1
 /usr/share/man/ja/man1/vim.1
@@ -2631,4 +2631,3 @@
 /usr/bin/xxd
 /usr/bin/vimtutor
 /usr/bin/vim
-/opt
