@@ -1,4 +1,4 @@
-5337c64e638212e4277ce2a7be83104e82d22e9c
+4bca15129dd496ee45bd3a3c9670af647992846a
 /usr/lib
 /usr/lib/cmake/cblas-3.12.1
 /usr/lib/cmake/cblas-3.12.1/cblas-targets.cmake
@@ -12,7 +12,6 @@
 /usr/lib/cmake/lapack-3.12.1/blas-targets.cmake
 /usr/lib/cmake/lapack-3.12.1/blas-targets-none.cmake
 /usr/lib/cmake/lapack-3.12.1/lapack-config-version.cmake
-/usr/lib/modules
 /usr/lib/liblapack.a
 /usr/lib/libcblas.a
 /usr/lib/libblas.a
@@ -30,9 +29,6 @@
 /usr/include/lapacke_mangling.h
 /usr/include/cblas_mangling.h
 /usr/include/cblas_f77.h
-/boot
-/boot/grub
-/boot/grub/grub.cfg
 /lib/libblas.so.3.12.1
 /lib/libblas.so.3
 /lib/libblas.so
