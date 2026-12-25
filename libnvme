@@ -1,9 +1,9 @@
-1.17
+1.17.1
 /usr/lib
+/usr/lib/libnvme-mi.so.1.17.1
 /usr/lib/libnvme.so.1
-/usr/lib/libnvme-mi.so.1.17.0
-/usr/lib/libnvme.so.1.17.0
 /usr/lib/libnvme.so
+/usr/lib/libnvme.so.1.17.1
 /usr/lib/python3.15/site-packages/libnvme
 /usr/lib/python3.15/site-packages/libnvme/__init__.py
 /usr/lib/python3.15/site-packages/libnvme/_nvme.cpython-315-x86_64-linux-gnu.so

@@ -1,6 +1,6 @@
-9.2.1598
+9.2.1599
 /usr/share/doc
-/usr/share/doc/vim-9.2.1598
+/usr/share/doc/vim-9.2.1599
 /usr/share/man/ja/man1/vimdiff.1
 /usr/share/man/ja/man1/xxd.1
 /usr/share/man/ja/man1/vim.1
@@ -1461,7 +1461,6 @@
 /usr/share/vim/vim92/bugreport.vim
 /usr/share/vim/vim92/filetype.vim
 /usr/share/vim/vim92/ftplugof.vim
-/usr/share/vim/vim92/ftplugin
 /usr/share/vim/vim92/ftplugin/svg.vim
 /usr/share/vim/vim92/ftplugin/masm.vim
 /usr/share/vim/vim92/ftplugin/xcompose.vim
