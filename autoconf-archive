@@ -1,4 +1,4 @@
-2026.11.11
+2026.12.26
 /usr/share/aclocal
 /usr/share/aclocal/ax_execinfo.m4
 /usr/share/aclocal/ax_check_girs_gjs.m4
@@ -163,6 +163,7 @@
 /usr/share/aclocal/ax_find_junit.m4
 /usr/share/aclocal/ax_compile_check_sizeof.m4
 /usr/share/aclocal/ax_luarocks_rock.m4
+/usr/share/aclocal/ax_c_compile_stdc.m4
 /usr/share/aclocal/ax_prog_javah.m4
 /usr/share/aclocal/ax_have_qt.m4
 /usr/share/aclocal/ax_lib_id3.m4
@@ -593,8 +594,4 @@
 /usr/share/doc/autoconf-archive/README
 /usr/share/info
 /usr/share/info/dir
-/usr/share/info/autoconf-archive.info-1
-/usr/share/info/autoconf-archive.info-3
-/usr/share/info/autoconf-archive.info-2
-/usr/share/info/autoconf-archive.info-4
 /usr/share/info/autoconf-archive.info
