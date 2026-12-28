@@ -1,13 +1,14 @@
-3.2.2
+3.2.3
 /usr/lib
 /usr/lib/cmake/ZXing
 /usr/lib/cmake/ZXing/ZXingConfig.cmake
 /usr/lib/cmake/ZXing/ZXingTargets.cmake
 /usr/lib/cmake/ZXing/ZXingConfigVersion.cmake
 /usr/lib/cmake/ZXing/ZXingTargets-release.cmake
-/usr/lib/libZXing.so.3.2.2
+/usr/lib/libZXing.so.3.2.3
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/zxing.pc
+/usr/lib/libZXing.so.4
 /usr/include/ZXing
 /usr/include/ZXing/Version.h
 /usr/include/ZXing/ReaderOptions.h
@@ -30,7 +31,7 @@
 /usr/include/ZXing/ContentType.h
 /usr/include/ZXing/ReadBarcode.h
 /usr/include/ZXing/CreateBarcode.h
-/lib/libZXing.so.3.2.2
+/lib/libZXing.so.3.2.3
 /lib/libZXing.so.4
 /lib/libZXing.so
 /lib/cmake/ZXing/ZXingTargets.cmake
