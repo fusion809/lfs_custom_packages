@@ -1,4 +1,4 @@
-3.0.11
+3.0.12
 /usr/lib
 /usr/lib/libpkgconf.so.8.0.0
 /usr/lib/pkgconfig
@@ -8,10 +8,10 @@
 /usr/share/aclocal
 /usr/share/aclocal/pkg.m4
 /usr/share/doc
-/usr/share/doc/pkgconf-3.0.11
-/usr/share/doc/pkgconf-3.0.11/COPYING
-/usr/share/doc/pkgconf-3.0.11/AUTHORS
-/usr/share/doc/pkgconf-3.0.11/README.md
+/usr/share/doc/pkgconf-3.0.12
+/usr/share/doc/pkgconf-3.0.12/COPYING
+/usr/share/doc/pkgconf-3.0.12/AUTHORS
+/usr/share/doc/pkgconf-3.0.12/README.md
 /usr/share/man/man7
 /usr/share/man/man7/pkg.m4.7
 /usr/share/man/man5
