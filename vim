@@ -1,6 +1,6 @@
-9.2.1617
+9.2.1622
 /usr/share/doc
-/usr/share/doc/vim-9.2.1617
+/usr/share/doc/vim-9.2.1622
 /usr/share/man/ja/man1/vimdiff.1
 /usr/share/man/ja/man1/xxd.1
 /usr/share/man/ja/man1/vim.1

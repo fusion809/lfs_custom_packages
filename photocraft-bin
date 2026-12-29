@@ -1,4 +1,4 @@
-0.24.6
+0.25.0
 /usr
 /usr/share
 /usr/share/bash-completion
@@ -44,6 +44,7 @@
 /usr/share/mime/packages/ai.storyteller.photocraft.xml
 /usr/share/man
 /usr/share/man/man1
+/usr/share/man/man1/photocraft-cli-perf-report.1
 /usr/share/man/man1/photocraft-cli-info.1
 /usr/share/man/man1/photocraft-cli-commands.1
 /usr/share/man/man1/photocraft-cli-batch.1

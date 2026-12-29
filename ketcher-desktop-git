@@ -1,4 +1,4 @@
-8bdbb49d4806c5608b1c184fe1991ccf2b7fd756
+402246d480dff417c9117fcd2853054d27449ca4
 /usr/share/metainfo
 /usr/share/metainfo/com.ketcher.desktop.metainfo.xml
 /usr/share/icons/hicolor/256x256/apps/com.ketcher.desktop.png
@@ -55,13 +55,13 @@
 /opt/ketcher-desktop/resources/ketcher-dist/standalone/robots.txt
 /opt/ketcher-desktop/resources/ketcher-dist/standalone/static
 /opt/ketcher-desktop/resources/ketcher-dist/standalone/static/js
-/opt/ketcher-desktop/resources/ketcher-dist/standalone/static/js/main.d276438f.js
-/opt/ketcher-desktop/resources/ketcher-dist/standalone/static/js/main.d276438f.js.LICENSE.txt
 /opt/ketcher-desktop/resources/ketcher-dist/standalone/static/js/874.60d3bf16.chunk.js
 /opt/ketcher-desktop/resources/ketcher-dist/standalone/static/js/127.aa15387f.chunk.js
 /opt/ketcher-desktop/resources/ketcher-dist/standalone/static/js/114.56dcdde4.chunk.js
+/opt/ketcher-desktop/resources/ketcher-dist/standalone/static/js/699.abdef6a5.chunk.js
+/opt/ketcher-desktop/resources/ketcher-dist/standalone/static/js/main.c865b920.js
 /opt/ketcher-desktop/resources/ketcher-dist/standalone/static/js/127.aa15387f.chunk.js.LICENSE.txt
-/opt/ketcher-desktop/resources/ketcher-dist/standalone/static/js/717.ab6ae1a9.chunk.js
+/opt/ketcher-desktop/resources/ketcher-dist/standalone/static/js/main.c865b920.js.LICENSE.txt
 /opt/ketcher-desktop/resources/ketcher-dist/standalone/static/css
 /opt/ketcher-desktop/resources/ketcher-dist/standalone/static/css/closable.61e68a08.css
 /opt/ketcher-desktop/resources/ketcher-dist/standalone/static/css/popup.61e68a08.css
