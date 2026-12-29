@@ -1,13 +1,12 @@
-4.3.0
+4.3.1
 /usr/lib
 /usr/lib/libjasper.so.8
-/usr/lib/libjasper.so.8.0.0
-/usr/lib/libjasper.so
+/usr/lib/libjasper.so.8.0.1
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/jasper.pc
 /usr/share/doc
-/usr/share/doc/jasper-version-4.3.0
-/usr/share/doc/jasper-version-4.3.0/README.md
+/usr/share/doc/jasper-version-4.3.1
+/usr/share/doc/jasper-version-4.3.1/README.md
 /usr/share/man/man1
 /usr/share/man/man1/imgcmp.1
 /usr/share/man/man1/jiv.1
@@ -42,7 +41,7 @@
 /usr/bin/jasper
 /usr/bin/jiv
 /usr/bin/imginfo
-/lib/libjasper.so.8.0.0
+/lib/libjasper.so.8.0.1
 /lib/libjasper.so.8
 /lib/libjasper.so
 /bin/jasper
