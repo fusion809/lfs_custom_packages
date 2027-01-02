@@ -1,4 +1,4 @@
-9c87dbac2c6b3dc380e77749a073e0c234b60e63
+7a63bc553c7f9cca9a9b7fca7640a04fcf7d30a1
 /usr/lib
 /usr/lib/libjacknet.so.0.1.0
 /usr/lib/jack
@@ -14,12 +14,10 @@
 /usr/lib/jack/audioadapter.so
 /usr/lib/jack/jack_proxy.so
 /usr/lib/jack/jack_net.so
-/usr/lib/libjacknet.so.0
 /usr/lib/libjackserver.so.0.1.0
 /usr/lib/libjack.so.0.1.0
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/jack.pc
-/usr/lib/libjacknet.so
 /usr/share/dbus-1/services
 /usr/share/dbus-1/services/org.jackaudio.service
 /usr/include/jack
