@@ -1,13 +1,11 @@
-2.3.3
+2.3.4
 /usr/lib
-/usr/lib/libz-ng.so
-/usr/lib/cmake
 /usr/lib/cmake/zlib-ng
 /usr/lib/cmake/zlib-ng/zlib-ng-targets.cmake
 /usr/lib/cmake/zlib-ng/zlib-ng-config.cmake
 /usr/lib/cmake/zlib-ng/zlib-ng-config-version.cmake
 /usr/lib/cmake/zlib-ng/zlib-ng-targets-none.cmake
-/usr/lib/libz-ng.so.2.3.3
+/usr/lib/libz-ng.so.2.3.4
 /usr/lib/pkgconfig
 /usr/lib/pkgconfig/zlib-ng.pc
 /usr/lib/libz-ng.so.2
@@ -15,7 +13,7 @@
 /usr/include/zconf-ng.h
 /usr/include/zlib_name_mangling-ng.h
 /usr/include/zlib-ng.h
-/lib/libz-ng.so.2.3.3
+/lib/libz-ng.so.2.3.4
 /lib/libz-ng.so.2
 /lib/libz-ng.so
 /lib/pkgconfig/zlib-ng.pc
